@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound() { return <main id="main-content" className="content-page section-shell"><p className="eyebrow">404 / ROUTE NOT FOUND</p><h1>THIS PAGE<br /><em>ISN’T HERE.</em></h1><p className="content-intro">Return to the FitZone Fitness experience and choose a current page.</p><Link href="/" className="button button-mint">Back to FITZONE FITNESS</Link></main>; }

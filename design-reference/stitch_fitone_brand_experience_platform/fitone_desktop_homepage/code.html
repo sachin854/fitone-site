@@ -1,0 +1,1687 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FITONE — The Human Performance Experience</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian-black': '#060707',
+        'on-obsidian-black': '#F5F5F2',
+        'carbon-black': '#0C0E0F',
+        'on-carbon-black': '#F5F5F2',
+        'graphite-grey': '#171A1C',
+        'on-graphite-grey': '#F5F5F2',
+        'industrial-grey': '#292D30',
+        'on-industrial-grey': '#F5F5F2',
+        'titanium-silver': '#A4A8AB',
+        'on-titanium-silver': '#060707',
+        'ice-white': '#F5F5F2',
+        'on-ice-white': '#060707',
+        'electric-volt': '#00E5A3',
+        'on-electric-volt': '#060707',
+        'primary': '#00E5A3',
+        'on-primary': '#060707',
+        'secondary': '#F5F5F2',
+        'on-secondary': '#060707',
+        'surface': '#060707',
+        'on-surface': '#F5F5F2',
+        'on-surface-variant': '#A4A8AB',
+        'surface-container-low': '#0C0E0F',
+        'surface-container': '#171A1C',
+        'surface-container-high': '#292D30',
+        'outline': '#292D30',
+        'outline-variant': '#A4A8AB',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '96px',
+        'page-margin': '64px',
+      },
+      fontFamily: {
+        'display': ['"Anton"', 'sans-serif'],
+        'headline': ['"Anton"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['160px', { lineHeight: '144px', letterSpacing: '-3px', fontWeight: '400' }],
+        'display-hero-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-xl': ['112px', { lineHeight: '104px', letterSpacing: '-2px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg': ['80px', { lineHeight: '78px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['56px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['36px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md-mobile': ['22px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['24px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '400' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '320ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Editorial & Kinetic Typography Utilities */
+    .text-outline-white { -webkit-text-stroke: 2px #F5F5F2; color: transparent; }
+    .text-outline-black { -webkit-text-stroke: 2px #060707; color: transparent; }
+    .text-outline-ghost { -webkit-text-stroke: 1.5px rgba(245, 245, 242, 0.12); color: transparent; }
+    .text-outline-volt { -webkit-text-stroke: 1.5px #00E5A3; color: transparent; }
+
+    /* Signature 12-Degree Diagonal Geometry */
+    .cut-12 { clip-path: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%); }
+    .cut-12-lg { clip-path: polygon(24px 0, 100% 0, calc(100% - 24px) 100%, 0 100%); }
+    .skew-12-neg { transform: skewX(-12deg); }
+    .skew-12-pos { transform: skewX(12deg); }
+
+    /* Marquee Animation */
+    @keyframes marqueeLeft {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    @keyframes marqueeRight {
+      0% { transform: translateX(-50%); }
+      100% { transform: translateX(0%); }
+    }
+    .animate-marquee-left { animation: marqueeLeft 26s linear infinite; }
+    .animate-marquee-right { animation: marqueeRight 32s linear infinite; }
+
+    /* Subtle Film Grain */
+    .film-grain {
+      background-image: radial-gradient(rgba(245, 245, 242, 0.04) 1px, transparent 0);
+      background-size: 3px 3px;
+    }
+
+    /* Architectural Grid Overlay */
+    .arch-grid {
+      background-image:
+        linear-gradient(to right, rgba(245, 245, 242, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(245, 245, 242, 0.06) 1px, transparent 1px);
+      background-size: 96px 96px;
+    }
+
+    /* Realistic Liquid Glassmorphism Material System */
+    .glass-ambient {
+      background-image:
+        radial-gradient(circle at 18% 22%, rgba(0, 229, 163, 0.24) 0%, transparent 45%),
+        radial-gradient(circle at 82% 72%, rgba(245, 245, 242, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 50% 50%, rgba(41, 45, 48, 0.30) 0%, transparent 70%);
+    }
+    .glass-panel, .liquid-glass {
+      position: relative;
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.13) 0%, rgba(255, 255, 255, 0.04) 48%, rgba(255, 255, 255, 0.08) 100%);
+      backdrop-filter: blur(22px) saturate(190%) brightness(1.08);
+      -webkit-backdrop-filter: blur(22px) saturate(190%) brightness(1.08);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      border-top-color: rgba(255, 255, 255, 0.45);
+      border-left-color: rgba(255, 255, 255, 0.32);
+      box-shadow:
+        0 28px 64px -12px rgba(0, 0, 0, 0.65),
+        inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.45),
+        inset 1px 0 1px 0 rgba(255, 255, 255, 0.22),
+        inset 0 -2px 6px 0 rgba(0, 229, 163, 0.10),
+        inset 0 0 24px rgba(0, 0, 0, 0.24);
+    }
+    .glass-panel-dark {
+      position: relative;
+      background: linear-gradient(135deg, rgba(16, 19, 21, 0.72) 0%, rgba(6, 7, 7, 0.58) 55%, rgba(23, 26, 28, 0.68) 100%);
+      backdrop-filter: blur(26px) saturate(175%) brightness(1.04);
+      -webkit-backdrop-filter: blur(26px) saturate(175%) brightness(1.04);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-top-color: rgba(255, 255, 255, 0.40);
+      box-shadow:
+        0 28px 64px -12px rgba(0, 0, 0, 0.72),
+        inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.36),
+        inset 0 -1.5px 4px 0 rgba(255, 255, 255, 0.10),
+        inset 0 0 28px rgba(0, 0, 0, 0.35);
+    }
+    .glass-panel-volt {
+      position: relative;
+      background: linear-gradient(135deg, rgba(0, 229, 163, 0.18) 0%, rgba(16, 19, 21, 0.66) 52%, rgba(0, 229, 163, 0.10) 100%);
+      backdrop-filter: blur(26px) saturate(195%) brightness(1.06);
+      -webkit-backdrop-filter: blur(26px) saturate(195%) brightness(1.06);
+      border: 1px solid rgba(0, 229, 163, 0.55);
+      border-top-color: rgba(142, 255, 214, 0.75);
+      box-shadow:
+        0 28px 64px -12px rgba(0, 0, 0, 0.68),
+        inset 0 1.5px 1px 0 rgba(142, 255, 214, 0.55),
+        inset 0 -2px 8px 0 rgba(0, 229, 163, 0.20),
+        inset 0 0 24px rgba(0, 0, 0, 0.28);
+    }
+    .liquid-capsule {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(12, 14, 15, 0.62) 100%);
+      backdrop-filter: blur(28px) saturate(190%) brightness(1.08);
+      -webkit-backdrop-filter: blur(28px) saturate(190%) brightness(1.08);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-top-color: rgba(255, 255, 255, 0.48);
+      box-shadow:
+        0 20px 48px rgba(0, 0, 0, 0.65),
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.45),
+        inset 0 -1px 3px rgba(0, 229, 163, 0.16);
+    }
+    .liquid-btn-volt {
+      background: linear-gradient(135deg, rgba(67, 255, 187, 0.96) 0%, rgba(0, 229, 163, 0.86) 55%, rgba(0, 179, 126, 0.92) 100%);
+      backdrop-filter: blur(16px) saturate(180%);
+      -webkit-backdrop-filter: blur(16px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      box-shadow:
+        0 14px 36px rgba(0, 229, 163, 0.28),
+        inset 0 2px 1px rgba(255, 255, 255, 0.70),
+        inset 0 -2px 5px rgba(0, 0, 0, 0.24);
+    }
+    .liquid-btn-clear {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.04) 100%);
+      backdrop-filter: blur(20px) saturate(180%) brightness(1.1);
+      -webkit-backdrop-filter: blur(20px) saturate(180%) brightness(1.1);
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      border-top-color: rgba(255, 255, 255, 0.58);
+      box-shadow:
+        0 14px 32px rgba(0, 0, 0, 0.45),
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.50),
+        inset 0 -1px 4px rgba(0, 229, 163, 0.14);
+    }
+
+    /* Physical Crystal Membership Pass Surfaces */
+    .pass-titanium {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.20) 0%, rgba(164, 168, 171, 0.10) 35%, rgba(20, 23, 25, 0.45) 68%, rgba(255, 255, 255, 0.14) 100%);
+      backdrop-filter: blur(24px) saturate(185%) brightness(1.10);
+      -webkit-backdrop-filter: blur(24px) saturate(185%) brightness(1.10);
+      border: 1px solid rgba(255, 255, 255, 0.38);
+      border-top: 2px solid rgba(255, 255, 255, 0.62);
+      box-shadow:
+        0 32px 64px rgba(0, 0, 0, 0.65),
+        inset 0 2px 2px rgba(255, 255, 255, 0.55),
+        inset 0 -2px 8px rgba(255, 255, 255, 0.18),
+        inset 0 0 32px rgba(0, 0, 0, 0.22);
+    }
+    .pass-carbon {
+      background: linear-gradient(140deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.03) 45%, rgba(12, 14, 15, 0.48) 100%);
+      backdrop-filter: blur(24px) saturate(180%) brightness(1.06);
+      -webkit-backdrop-filter: blur(24px) saturate(180%) brightness(1.06);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-top: 2px solid rgba(255, 255, 255, 0.48);
+      box-shadow:
+        0 32px 64px rgba(0, 0, 0, 0.65),
+        inset 0 2px 1px rgba(255, 255, 255, 0.42),
+        inset 0 -2px 6px rgba(0, 229, 163, 0.12),
+        inset 0 0 28px rgba(0, 0, 0, 0.28);
+    }
+
+    /* Custom Scrollbar */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-marquee-left, .animate-marquee-right { animation: none; }
+      #intro-overlay { display: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-obsidian-black text-ice-white font-body antialiased selection:bg-electric-volt selection:text-on-electric-volt overflow-x-hidden">
+
+  <!-- =========================================================
+       03 — SIGNATURE WEBSITE OPENING (< 1.5s, Skippable)
+  ========================================================== -->
+  <div id="intro-overlay" class="fixed inset-0 z-50 bg-obsidian-black flex flex-col items-center justify-center transition-opacity duration-surface-enter">
+    <div class="flex flex-col items-center gap-gutter-lg px-gutter-lg text-center">
+      <div id="intro-line" class="w-32 h-0.5 bg-electric-volt transition-transform duration-surface-enter"></div>
+      <div class="flex items-center gap-gutter-md">
+        <span class="font-display text-display-xl text-ice-white tracking-tight">FIT</span>
+        <span class="font-display text-display-xl text-electric-volt -skew-x-12">1</span>
+        <span class="font-display text-display-xl text-ice-white tracking-tight">NE</span>
+      </div>
+      <div class="flex items-center gap-gutter-xl font-label text-label-md text-titanium-silver uppercase">
+        <span>ONE BODY.</span>
+        <span class="text-electric-volt">ONE MIND.</span>
+        <span>ONE MISSION.</span>
+      </div>
+    </div>
+    <button id="skip-intro-btn" type="button" class="absolute bottom-gutter-xl right-page-margin font-label text-label-sm uppercase text-titanium-silver hover:text-electric-volt border border-outline px-gutter-md py-gutter-sm transition-colors duration-state-change">
+      SKIP INTRO →
+    </button>
+  </div>
+
+  <!-- =========================================================
+       05 — FLOATING NAVIGATION EXPERIENCE
+  ========================================================== -->
+  <header id="main-nav" class="fixed top-5 left-1/2 -translate-x-1/2 w-[calc(100%-48px)] max-w-[1320px] z-40 rounded-full liquid-capsule transition-all duration-surface-enter">
+    <div class="px-8 h-16 flex items-center justify-between">
+      <!-- Left: Custom FITONE Wordmark + F1 Symbol -->
+      <a href="#hero" class="flex items-center gap-gutter-sm group" aria-label="FITONE Home">
+        <svg width="136" height="32" viewBox="0 0 136 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M4 28L12 4H30L28 10H16L14.5 14.5H24L22 20H12.5L10 28H4Z" fill="#F5F5F2"></path>
+          <path d="M32 28L40 4H47L39 28H32Z" fill="#F5F5F2"></path>
+          <path d="M49 10L51 4H71L69 10H62L56 28H49L55 10H49Z" fill="#F5F5F2"></path>
+          <!-- Sharp 12-deg "1" / O integrated athletic mark -->
+          <path d="M74 4H88L80 28H66L74 4Z" fill="#00E5A3"></path>
+          <path d="M79 9H82L76.5 23H73.5L79 9Z" fill="#060707"></path>
+          <path d="M89 28L97 4H104L107 17L111.5 4H118L110 28H103L100 15L95.5 28H89Z" fill="#F5F5F2"></path>
+          <path d="M119 28L127 4H136L134 10H131L129.5 13.5H134.5L132.5 19H127.5L126 22.5H133L131 28H119Z" fill="#F5F5F2"></path>
+        </svg>
+      </a>
+
+      <!-- Center: Editorial Navigation -->
+      <nav class="hidden lg:flex items-center gap-gutter-xl" aria-label="Primary Navigation">
+        <a href="#story" class="font-label text-label-md uppercase text-ice-white hover:text-electric-volt transition-colors duration-state-change">Experience</a>
+        <a href="#programs" class="font-label text-label-md uppercase text-ice-white hover:text-electric-volt transition-colors duration-state-change">Training</a>
+        <a href="#trainers" class="font-label text-label-md uppercase text-ice-white hover:text-electric-volt transition-colors duration-state-change">Coaches</a>
+        <a href="#membership" class="font-label text-label-md uppercase text-ice-white hover:text-electric-volt transition-colors duration-state-change">Membership</a>
+        <a href="#transformations" class="font-label text-label-md uppercase text-ice-white hover:text-electric-volt transition-colors duration-state-change">Results</a>
+        <a href="#location" class="font-label text-label-md uppercase text-ice-white hover:text-electric-volt transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <!-- Right: Primary Liquid Glass Action -->
+      <div class="flex items-center gap-gutter-md">
+        <!-- COMPONENT: button-primary -->
+        <a href="#whatsapp-enquiry" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-sm liquid-btn-volt rounded-full text-on-electric-volt px-gutter-lg py-gutter-sm font-label text-label-md uppercase transition-transform duration-state-change hover:scale-105">
+          <span data-design-text-token="label-md">JOIN NOW ↗</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         04 — BREATHTAKING CINEMATIC HERO (Liquid Glassmorphism)
+    ========================================================== -->
+    <section id="hero" class="relative min-h-[1024px] w-full bg-obsidian-black overflow-hidden flex flex-col justify-between pt-28 pb-gutter-xl" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <!-- Enormous Semi-Transparent Background Number 01 -->
+      <div class="absolute -left-6 top-16 select-none pointer-events-none z-0">
+        <span class="font-display text-[380px] leading-none text-outline-ghost tabular-nums">01</span>
+      </div>
+
+      <!-- Subtle Electric Lime Backlighting Glow behind Athlete -->
+      <div class="absolute right-[10%] top-[16%] w-[560px] h-[560px] rounded-full bg-electric-volt/20 blur-3xl pointer-events-none z-0"></div>
+
+      <!-- Full-Bleed Athlete Photography (Centre-Right ~65% visual area) -->
+      <div class="absolute inset-0 z-10 pointer-events-none">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAOBunYMk4rtpYda4oOqDZ1KItj430L4AVEmdXRsKQUcm3Hj0fpUF9z4_qIsO4Xb1c2p8ysS0merf_77M1bjVK78CDsB-WXux5xYYIn7ij3M4-r4sJEA2dMHMjeMU_YgwR90OKKWAjzes6I3WRkEBjCIOJOi8flJKTcVC_yfkykkuIAeAB75BdkbGu6EqrdmeiuvmzA-7tkfz4jKmO2azznSKAbVElQbGlWL2OLtlDVtPg9DDES" alt="FITONE athlete mid-deadlift in dramatic rim lighting" class="w-full h-full object-cover object-right opacity-95">
+        <div class="absolute inset-0 bg-gradient-to-r from-obsidian-black via-obsidian-black/55 to-transparent"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-obsidian-black via-transparent to-obsidian-black/45"></div>
+      </div>
+
+      <!-- Film Grain Texture -->
+      <div class="absolute inset-0 film-grain pointer-events-none z-10"></div>
+
+      <!-- Top Floating Spatial Telemetry Capsule -->
+      <div class="relative z-20 max-w-[1440px] w-full mx-auto px-page-margin pt-gutter-sm">
+        <div class="inline-flex flex-wrap items-center gap-gutter-lg glass-panel-dark rounded-full px-6 py-2.5">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-2 h-2 rounded-full bg-electric-volt inline-block"></span>
+            <span class="font-label text-label-sm uppercase text-ice-white">FITONE PERFORMANCE SERIES</span>
+          </div>
+          <span class="hidden md:inline text-ice-white/25">|</span>
+          <span class="hidden md:inline font-label text-label-sm uppercase text-ice-white">12.9716° N, 77.5946° E</span>
+          <span class="hidden md:inline text-ice-white/25">|</span>
+          <span class="font-label text-label-sm uppercase text-electric-volt">OPEN NOW · 05:00 – 23:00</span>
+          <span class="hidden sm:inline text-ice-white/25">|</span>
+          <span class="hidden sm:inline font-label text-label-sm uppercase tabular-nums text-ice-white">01 / 05</span>
+        </div>
+      </div>
+
+      <!-- Hero Center Composition: Layered Enormous Typography + Spatial Liquid Glass HUD -->
+      <div class="relative z-20 max-w-[1440px] w-full mx-auto px-page-margin my-auto py-gutter-xl grid grid-cols-12 items-end gap-gutter-xl">
+        <div class="col-span-12 lg:col-span-7 flex flex-col gap-gutter-lg">
+          <h1 class="font-display text-display-hero uppercase tracking-tight leading-none select-none">
+            <span class="block text-ice-white">BUILT</span>
+            <span class="block text-outline-white">BEYOND</span>
+            <span class="block text-electric-volt">LIMITS.</span>
+          </h1>
+
+          <div class="flex flex-col gap-gutter-lg pt-gutter-sm">
+            <p class="font-body text-body-lg text-ice-white max-w-md text-pretty">
+              Strength is earned. Confidence is built.
+              <span class="text-titanium-silver">Your next version starts inside 18,000 sq. ft. of industrial performance architecture.</span>
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <!-- COMPONENT: button-primary -->
+              <a href="#whatsapp-enquiry" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-sm liquid-btn-volt rounded-full text-on-electric-volt px-gutter-xl py-gutter-md font-label text-label-lg uppercase transition-transform duration-state-change hover:scale-105">
+                <span data-design-text-token="label-lg">START MY JOURNEY ↗</span>
+              </a>
+              <!-- COMPONENT: button-secondary -->
+              <a href="#gym-tour" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-gutter-sm liquid-btn-clear rounded-full text-ice-white px-gutter-xl py-gutter-md font-label text-label-lg uppercase transition-all duration-state-change hover:border-electric-volt hover:text-electric-volt">
+                <span data-design-text-token="label-lg">EXPLORE THE GYM →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating Spatial Liquid Glass HUD over Athlete Photography -->
+        <div class="col-span-12 lg:col-span-5 flex lg:justify-end items-end">
+          <div class="glass-panel rounded-3xl p-6 w-full max-w-md flex flex-col gap-5">
+            <div class="flex items-center justify-between border-b border-ice-white/15 pb-3">
+              <span class="font-label text-label-sm uppercase text-ice-white">FACILITY TELEMETRY</span>
+              <span class="inline-flex items-center gap-1.5 font-label text-label-sm uppercase text-electric-volt">
+                <span class="w-2 h-2 rounded-full bg-electric-volt"></span>
+                LIVE
+              </span>
+            </div>
+
+            <div class="grid grid-cols-3 gap-4">
+              <div>
+                <div class="font-display text-headline-lg text-ice-white tabular-nums leading-none">18K</div>
+                <div class="font-label text-label-sm uppercase text-ice-white mt-1">SQ FT</div>
+              </div>
+              <div>
+                <div class="font-display text-headline-lg text-electric-volt tabular-nums leading-none">50+</div>
+                <div class="font-label text-label-sm uppercase text-ice-white mt-1">STATIONS</div>
+              </div>
+              <div>
+                <div class="font-display text-headline-lg text-ice-white tabular-nums leading-none">15+</div>
+                <div class="font-label text-label-sm uppercase text-ice-white mt-1">COACHES</div>
+              </div>
+            </div>
+
+            <!-- Spherical Liquid Crystal Film Control -->
+            <div class="border-t border-ice-white/15 pt-4 flex items-center justify-between">
+              <button id="watch-film-btn" type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Watch the film" class="group flex items-center gap-gutter-md text-left w-full">
+                <span class="w-12 h-12 rounded-full liquid-btn-clear group-hover:bg-electric-volt group-hover:text-on-electric-volt flex items-center justify-center transition-colors duration-state-change shrink-0">
+                  <span class="material-symbols-outlined">play_arrow</span>
+                </span>
+                <span class="flex flex-col">
+                  <span class="font-label text-label-md uppercase text-ice-white group-hover:text-electric-volt transition-colors">WATCH THE FILM</span>
+                  <span class="font-label text-label-sm uppercase text-ice-white">01:42 · 4K CAMPAIGN</span>
+                </span>
+              </button>
+              <span class="font-label text-label-sm uppercase text-electric-volt shrink-0">↗</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Scroll Indicator -->
+      <div class="relative z-20 max-w-[1440px] w-full mx-auto px-page-margin flex items-center justify-between border-t border-ice-white/15 pt-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <span class="w-2 h-2 rounded-full bg-electric-volt"></span>
+          <span class="font-label text-label-sm uppercase text-ice-white">SCROLL TO ENTER FACILITY</span>
+        </div>
+        <div class="flex items-center gap-gutter-sm font-label text-label-sm uppercase text-ice-white">
+          <span>PERFORMANCE INDEX</span>
+          <span class="material-symbols-outlined text-electric-volt">south</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         06 — KINETIC BRAND MARQUEE (Diagonal Electric Volt Strip)
+    ========================================================== -->
+    <section class="relative bg-electric-volt text-on-electric-volt py-gutter-lg -my-4 z-30 -skew-y-1 overflow-hidden border-y border-obsidian-black">
+      <div class="flex whitespace-nowrap animate-marquee-left">
+        <div class="flex items-center gap-gutter-xl pr-gutter-xl font-display text-headline-lg uppercase tracking-tight">
+          <span>STRENGTH ✦ DISCIPLINE ✦ POWER ✦ ENDURANCE ✦ CONSISTENCY ✦ PERFORMANCE ✦ FITONE ✦</span>
+          <span>STRENGTH ✦ DISCIPLINE ✦ POWER ✦ ENDURANCE ✦ CONSISTENCY ✦ PERFORMANCE ✦ FITONE ✦</span>
+        </div>
+      </div>
+      <div class="flex whitespace-nowrap animate-marquee-right mt-1 opacity-40">
+        <div class="flex items-center gap-gutter-xl pr-gutter-xl font-display text-headline-md uppercase text-outline-black">
+          <span>ONE BODY · ONE MIND · ONE MISSION · HUMAN PERFORMANCE ARCHITECTURE · FITONE 01 ·</span>
+          <span>ONE BODY · ONE MIND · ONE MISSION · HUMAN PERFORMANCE ARCHITECTURE · FITONE 01 ·</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         07 — IMMERSIVE BRAND STORYTELLING (Asymmetric + "1" Image Mask)
+    ========================================================== -->
+    <section id="story" class="relative bg-obsidian-black glass-ambient py-section overflow-hidden">
+      <div class="max-w-[1440px] mx-auto px-page-margin">
+        <div class="grid grid-cols-12 gap-gutter-lg items-start">
+          <!-- Left Side: Oversized Editorial Typography -->
+          <div class="col-span-12 lg:col-span-6 flex flex-col gap-gutter-xl pt-gutter-xl">
+            <span class="font-label text-label-md uppercase text-electric-volt">02 / THE PHILOSOPHY</span>
+
+            <h2 class="font-display text-display-xl uppercase leading-none">
+              <span class="block text-ice-white">WE DON&#39;T</span>
+              <span class="block text-ice-white">JUST BUILD</span>
+              <span class="block text-outline-white">BODIES.</span>
+            </h2>
+
+            <h3 class="font-display text-display-lg uppercase text-electric-volt leading-none">
+              WE BUILD<br>BELIEF.
+            </h3>
+
+            <p class="font-body text-body-lg text-titanium-silver max-w-prose text-pretty">
+              Every transformation begins with a decision. At FitOne, we bring together expert coaching, purposeful training and a community that pushes you to become stronger every day.
+            </p>
+
+            <!-- Secondary Overlapping Morning Training Photo + Editorial Caption -->
+            <div class="relative mt-gutter-lg grid grid-cols-12 gap-gutter-md items-end">
+              <div class="col-span-8 relative overflow-hidden border border-outline">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA6xyPaWGw95ELaoI5egl9YXMXfs9O60jQoSVoKFrHHN2eqkPzSU2w4GIrpI8NppiZ9Rc62D_dhY_ynqP0uWNuFBvJitEhMZ3InzdXuOzhFvlQkAg8ZLHq3Iaody7l5WucihREqnf2EgOhamg4gDaewqUTBzs0B6tUft9pu5CgzLaAof924iNVc0wCclF9mYk1cM8-kBPVZR9swDnis_oDNSRx_HWB5HAqki-zk660ZBO6oEubHdw" alt="Early morning barbell preparation at FITONE" class="w-full h-64 object-cover grayscale hover:grayscale-0 transition-all duration-surface-enter">
+              </div>
+              <div class="col-span-4 pb-gutter-sm">
+                <span class="font-label text-label-sm uppercase text-electric-volt block mb-1">05:30 AM</span>
+                <p class="font-body text-body-sm text-titanium-silver">First shaft of light. Chalk on iron. Zero distractions.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Side: Tall Cinematic Coaching Photo + Signature "1" Image Mask -->
+          <div class="col-span-12 lg:col-span-6 relative">
+            <div class="relative overflow-hidden border border-outline">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC36_KZHm0Vz6HDGMRarVEUPtc-fWHv1GAyOfWfMwmc5Uavd8Pb0MyK6p9Snq9GGX8cPG8tjRLwRCRlw8ZoKye2anUJk7GbR2L1EPwFCAzKHjEfzmkTKj6DotmKgFRStVCMOb-rn7gqxbAJp1pTr5ClUHQX3o9PU71rQ55-31R3-stkt9lBWx5ehde_nx1-ClNACzvOF_oeuDw5u9mU6PmbPtg2uISSA7FqyIpdI4d8xZq2fqXC25Gv" alt="Elite FITONE coach guiding a heavy squat" class="w-full h-[680px] object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian-black via-transparent to-transparent"></div>
+              <div class="absolute bottom-gutter-lg left-gutter-lg right-gutter-lg flex items-end justify-between">
+                <div>
+                  <span class="font-label text-label-sm uppercase text-electric-volt">PRECISION COACHING</span>
+                  <p class="font-title text-title-lg text-ice-white">Every rep observed. Every milestone engineered.</p>
+                </div>
+                <span class="font-label text-label-sm uppercase text-titanium-silver">FIG. 02A</span>
+              </div>
+            </div>
+
+            <!-- Signature Visual Element: Large Number "1" Acting as an Image Mask -->
+            <div class="mt-gutter-xl flex items-center gap-gutter-xl glass-panel p-gutter-lg">
+              <svg width="140" height="180" viewBox="0 0 140 180" class="shrink-0" aria-label="Number 1 masked with gym photography">
+                <defs>
+                  <clipPath id="clip-num-one">
+                    <polygon points="52,8 112,8 84,172 28,172 48,54 20,68 26,32"></polygon>
+                  </clipPath>
+                </defs>
+                <image href="../../images/hero_athlete.jpg" width="180" height="180" preserveAspectRatio="xMidYMid slice" clip-path="url(#clip-num-one)"></image>
+                <polygon points="52,8 112,8 84,172 28,172 48,54 20,68 26,32" fill="none" stroke="#00E5A3" stroke-width="2"></polygon>
+              </svg>
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-sm uppercase text-electric-volt">THE UNIT OF ONE</span>
+                <p class="font-body text-body-md text-ice-white">
+                  One standard of excellence across 18,000 sq. ft. of industrial performance architecture.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         08 — THE FITONE PERFORMANCE INDEX (Architectural Grid Report)
+    ========================================================== -->
+    <section id="performance-index" class="relative py-section bg-carbon-black overflow-hidden border-y border-outline">
+      <div class="absolute inset-0 z-0">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBcmD_udMs40itUCEoNldw9nAjFY_twOZEMqM6ZbWLWwibX62W6oYQAomSysxKQRYfncnO0DUV1roxRXXNb02Jap71OWVzBqbj-ijVwZe4J2OkXcZx6ou78cKfvtWop4cAnYqAlibSn5qpydi-Oew2VNQiyrqsJE8aBEZf0k6_l49tR1eDOTEf02IbKBCl8T-Bne52_YsEIu61SMikwRUMyvf5O290AmYHBJQXXlPm1HCyPWUBe6Q" alt="FITONE industrial gym interior" class="w-full h-full object-cover opacity-35 grayscale">
+        <div class="absolute inset-0 arch-grid"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-obsidian-black/75 via-obsidian-black/45 to-obsidian-black/85"></div>
+      </div>
+
+      <div class="relative z-10 max-w-[1440px] mx-auto px-page-margin">
+        <div class="flex flex-col md:flex-row md:items-end justify-between border-b border-ice-white/15 pb-gutter-lg mb-gutter-xl gap-gutter-md">
+          <div>
+            <span class="font-label text-label-md uppercase text-electric-volt block mb-gutter-sm">03 / TELEMETRY REPORT</span>
+            <h2 class="font-display text-display-lg uppercase text-ice-white">THE FITONE PERFORMANCE INDEX</h2>
+          </div>
+          <span class="font-label text-label-sm uppercase text-titanium-silver">LIVE FACILITY BENCHMARKS · REPLACEABLE METRICS</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <div class="glass-panel-dark p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-titanium-silver">IDX — 01</span>
+              <span class="w-3 h-0.5 bg-electric-volt"></span>
+            </div>
+            <div>
+              <div class="font-display text-display-xl text-ice-white tabular-nums leading-none" data-counter="1500">1,500+</div>
+              <div class="font-label text-label-md uppercase text-electric-volt mt-gutter-md">MEMBERS TRAINING</div>
+            </div>
+          </div>
+
+          <div class="glass-panel-dark p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-titanium-silver">IDX — 02</span>
+              <span class="w-3 h-0.5 bg-electric-volt"></span>
+            </div>
+            <div>
+              <div class="font-display text-display-xl text-ice-white tabular-nums leading-none" data-counter="15">15+</div>
+              <div class="font-label text-label-md uppercase text-electric-volt mt-gutter-md">EXPERT COACHES</div>
+            </div>
+          </div>
+
+          <div class="glass-panel-dark p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-titanium-silver">IDX — 03</span>
+              <span class="w-3 h-0.5 bg-electric-volt"></span>
+            </div>
+            <div>
+              <div class="font-display text-display-xl text-ice-white tabular-nums leading-none" data-counter="500">500+</div>
+              <div class="font-label text-label-md uppercase text-electric-volt mt-gutter-md">TRANSFORMATIONS</div>
+            </div>
+          </div>
+
+          <div class="glass-panel-dark p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-titanium-silver">IDX — 04</span>
+              <span class="w-3 h-0.5 bg-electric-volt"></span>
+            </div>
+            <div>
+              <div class="font-display text-display-xl text-ice-white tabular-nums leading-none" data-counter="50">50+</div>
+              <div class="font-label text-label-md uppercase text-electric-volt mt-gutter-md">TRAINING STATIONS</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         09 — INTERACTIVE FITNESS GOAL EXPERIENCE
+    ========================================================== -->
+    <section id="goals" class="relative bg-obsidian-black glass-ambient py-section border-b border-outline overflow-hidden">
+      <div class="absolute inset-0 z-0 pointer-events-none">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDk4nr1ofmv3oJWeTdpFBbPo1jVpsXJP34ynuppD7s3D4Rc52OG0yHgX5sDvFXgBJixq5O0bsJF1E1uylJsRdOTs1iMJ3VWGwPqRAR0P5HXw7WyZdSP25JYIXDZHHJO5h8WCXEzUqSpKFNctPFNfJ-EfSKA5GUegjsmP_cU-eYMNxmftAJW58tl4N5P0QjCISzlgaUcwrLT_w0Tl1XEfEGsyoGoVbs0isOwT-CtMjGWCDu-RwMq" alt class="w-full h-full object-cover opacity-20 grayscale">
+        <div class="absolute inset-0 bg-gradient-to-b from-obsidian-black/80 via-obsidian-black/55 to-obsidian-black/90"></div>
+      </div>
+      <div class="relative z-10 max-w-[1440px] mx-auto px-page-margin">
+        <div class="mb-gutter-xl">
+          <span class="font-label text-label-md uppercase text-electric-volt block mb-gutter-sm">04 / GOAL CONFIGURATOR</span>
+          <h2 class="font-display text-display-xl uppercase text-ice-white leading-none">WHAT ARE YOU<br>TRAINING FOR?</h2>
+        </div>
+
+        <div class="grid grid-cols-12 gap-gutter-xl items-stretch">
+          <!-- Left: Vertical List of Numbered Goals -->
+          <div class="col-span-12 lg:col-span-6 flex flex-col justify-between border-t border-outline">
+            <button type="button" data-goal="0" class="goal-item group text-left py-gutter-lg border-b border-outline flex items-center justify-between transition-colors">
+              <span class="font-display text-headline-lg uppercase text-electric-volt">01 — FAT LOSS</span>
+              <span class="font-label text-label-md text-electric-volt">ACTIVE →</span>
+            </button>
+            <button type="button" data-goal="1" class="goal-item group text-left py-gutter-lg border-b border-outline flex items-center justify-between transition-colors">
+              <span class="font-display text-headline-lg uppercase text-titanium-silver group-hover:text-ice-white">02 — MUSCLE GAIN</span>
+              <span class="font-label text-label-md text-titanium-silver opacity-0 group-hover:opacity-100">SELECT →</span>
+            </button>
+            <button type="button" data-goal="2" class="goal-item group text-left py-gutter-lg border-b border-outline flex items-center justify-between transition-colors">
+              <span class="font-display text-headline-lg uppercase text-titanium-silver group-hover:text-ice-white">03 — STRENGTH</span>
+              <span class="font-label text-label-md text-titanium-silver opacity-0 group-hover:opacity-100">SELECT →</span>
+            </button>
+            <button type="button" data-goal="3" class="goal-item group text-left py-gutter-lg border-b border-outline flex items-center justify-between transition-colors">
+              <span class="font-display text-headline-lg uppercase text-titanium-silver group-hover:text-ice-white">04 — ENDURANCE</span>
+              <span class="font-label text-label-md text-titanium-silver opacity-0 group-hover:opacity-100">SELECT →</span>
+            </button>
+            <button type="button" data-goal="4" class="goal-item group text-left py-gutter-lg border-b border-outline flex items-center justify-between transition-colors">
+              <span class="font-display text-headline-lg uppercase text-titanium-silver group-hover:text-ice-white">05 — BODY TRANSFORMATION</span>
+              <span class="font-label text-label-md text-titanium-silver opacity-0 group-hover:opacity-100">SELECT →</span>
+            </button>
+            <button type="button" data-goal="5" class="goal-item group text-left py-gutter-lg border-b border-outline flex items-center justify-between transition-colors">
+              <span class="font-display text-headline-lg uppercase text-titanium-silver group-hover:text-ice-white">06 — GENERAL FITNESS</span>
+              <span class="font-label text-label-md text-titanium-silver opacity-0 group-hover:opacity-100">SELECT →</span>
+            </button>
+          </div>
+
+          <!-- Right: Corresponding Cinematic Athlete Photo + Configurator Output -->
+          <div class="col-span-12 lg:col-span-6 relative glass-panel rounded-3xl overflow-hidden flex flex-col justify-between min-h-[560px]">
+            <img id="goal-image" src="https://lh3.googleusercontent.com/aida/ALJJyrBzEqIvO9nTmdnIXM3cq1x3RoQRxXixT6PaNLOQ9w3gLPgbEdvVueX4ZAzGeO7NL0HQQZNYkAcPrs-hiDjn9Kpe_ELmGimpB72QCRU2NSwAomlgn2zAcMEcFSz2QM9ARUXkKWEsdQoKvgfDrAY_IZESy4KEj25RWytzCcybhO_B0DPR2II4fWzSe4PVS36nd19Lyi0ewxzayLy-rU277g_roOr3VBFhie5wJvyGY39A71MfzRcvXDJhPaqeI8Dj" alt="Athlete training for selected goal" class="w-full h-80 object-cover transition-transform duration-surface-enter">
+            <div class="p-gutter-xl flex flex-col gap-gutter-md glass-panel-dark border-0 border-t border-ice-white/15">
+              <div class="flex items-center justify-between border-b border-ice-white/15 pb-gutter-sm">
+                <span id="goal-badge" class="font-label text-label-sm uppercase text-electric-volt">RECOMMENDED: FITONE PRO PASS</span>
+                <span id="goal-programs" class="font-label text-label-sm uppercase text-ice-white">HIIT · METABOLIC · NUTRITION</span>
+              </div>
+              <p id="goal-desc" class="font-body text-body-md text-ice-white">
+                High-output metabolic conditioning paired with sustainable caloric periodisation and bi-weekly body composition tracking.
+              </p>
+              <div class="pt-gutter-sm">
+                <a id="goal-wa-link" href="https://wa.me/919876543210?text=Hello%20FitOne%20Team!%20I%20am%20interested%20in%20Fat%20Loss%20training." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm liquid-btn-volt rounded-full text-on-electric-volt px-gutter-lg py-gutter-sm font-label text-label-md uppercase hover:scale-105 transition-transform">
+                  <span>ENQUIRE ABOUT THIS GOAL ON WHATSAPP ↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         10 — SIGNATURE TRAINING PROGRAMS (Horizontal Sports Posters)
+    ========================================================== -->
+    <section id="programs" class="relative bg-carbon-black py-section overflow-hidden">
+      <div class="max-w-[1440px] mx-auto px-page-margin mb-gutter-xl flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+        <div>
+          <span class="font-label text-label-md uppercase text-electric-volt block mb-gutter-sm">05 / 10 DISCIPLINES</span>
+          <h2 class="font-display text-display-xl uppercase text-ice-white leading-none">FIND YOUR<br>DISCIPLINE.</h2>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <span class="font-label text-label-sm uppercase text-titanium-silver">SCROLL HORIZONTALLY · CLICK POSTER FOR DETAILS</span>
+          <button id="prog-prev" type="button" aria-label="Scroll programs left" class="w-12 h-12 glass-panel hover:border-electric-volt text-ice-white flex items-center justify-center transition-colors">
+            <span class="material-symbols-outlined">west</span>
+          </button>
+          <button id="prog-next" type="button" aria-label="Scroll programs right" class="w-12 h-12 glass-panel hover:border-electric-volt text-ice-white flex items-center justify-center transition-colors">
+            <span class="material-symbols-outlined">east</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Horizontal Scrolling Gallery (~35% desktop width per poster) -->
+      <div id="programs-track" class="flex gap-gutter-lg overflow-x-auto no-scrollbar px-page-margin pb-gutter-md">
+        <!-- Rendered by JS for all 10 disciplines -->
+      </div>
+
+      <!-- Expandable Program Detail Panel -->
+      <div id="program-detail" hidden class="max-w-[1440px] mx-auto px-page-margin mt-gutter-xl">
+        <div class="glass-panel-volt p-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+          <div class="col-span-12 lg:col-span-7 flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <span id="prog-detail-num" class="font-label text-label-md text-electric-volt uppercase">PROGRAM 01</span>
+              <button id="close-prog-detail" type="button" class="font-label text-label-sm text-titanium-silver hover:text-ice-white uppercase">CLOSE ✕</button>
+            </div>
+            <h3 id="prog-detail-title" class="font-display text-headline-lg uppercase text-ice-white">STRENGTH TRAINING</h3>
+            <p id="prog-detail-desc" class="font-body text-body-md text-titanium-silver"></p>
+            <div class="grid grid-cols-3 gap-gutter-md border-t border-ice-white/15 pt-gutter-md">
+              <div>
+                <span class="font-label text-label-sm text-titanium-silver block">DURATION</span>
+                <span id="prog-detail-duration" class="font-title text-title-lg text-ice-white">60 MIN</span>
+              </div>
+              <div>
+                <span class="font-label text-label-sm text-titanium-silver block">LEVEL</span>
+                <span id="prog-detail-level" class="font-title text-title-lg text-ice-white">ALL LEVELS</span>
+              </div>
+              <div>
+                <span class="font-label text-label-sm text-titanium-silver block">FORMAT</span>
+                <span id="prog-detail-format" class="font-title text-title-lg text-ice-white">COACHED BLOCK</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-span-12 lg:col-span-5 flex lg:justify-end">
+            <a id="prog-detail-wa" href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm bg-electric-volt text-on-electric-volt px-gutter-xl py-gutter-md font-label text-label-lg uppercase hover:bg-ice-white transition-colors cut-12">
+              <span>BOOK TRIAL SESSION ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         11 — CINEMATIC GYM EXPLORATION (Luxury Showroom Hotspots)
+    ========================================================== -->
+    <section id="gym-tour" class="relative bg-obsidian-black py-section border-t border-outline">
+      <div class="max-w-[1440px] mx-auto px-page-margin mb-gutter-xl flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+        <div>
+          <span class="font-label text-label-md uppercase text-electric-volt block mb-gutter-sm">06 / ARCHITECTURAL FACILITY</span>
+          <h2 class="font-display text-display-xl uppercase text-ice-white leading-none">STEP INSIDE<br>FITONE.</h2>
+        </div>
+        <a href="#whatsapp-enquiry" class="inline-flex items-center gap-gutter-sm liquid-btn-clear rounded-full text-ice-white px-gutter-xl py-gutter-md font-label text-label-lg uppercase hover:border-electric-volt hover:text-electric-volt transition-colors">
+          <span>BOOK A GYM VISIT ↗</span>
+        </a>
+      </div>
+
+      <div class="max-w-[1440px] mx-auto px-page-margin">
+        <div class="relative w-full h-[640px] rounded-3xl border border-ice-white/20 overflow-hidden bg-carbon-black">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDk4nr1ofmv3oJWeTdpFBbPo1jVpsXJP34ynuppD7s3D4Rc52OG0yHgX5sDvFXgBJixq5O0bsJF1E1uylJsRdOTs1iMJ3VWGwPqRAR0P5HXw7WyZdSP25JYIXDZHHJO5h8WCXEzUqSpKFNctPFNfJ-EfSKA5GUegjsmP_cU-eYMNxmftAJW58tl4N5P0QjCISzlgaUcwrLT_w0Tl1XEfEGsyoGoVbs0isOwT-CtMjGWCDu-RwMq" alt="FITONE architectural luxury gym interior" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-obsidian-black/25"></div>
+
+          <!-- Interactive Numbered Hotspots (01 - 07) -->
+          <button type="button" data-zone="0" style="top: 32%; left: 22%;" class="hotspot-btn absolute -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-electric-volt text-on-electric-volt font-label text-label-sm font-bold flex items-center justify-center border border-ice-white/60 shadow-lg hover:scale-110 transition-transform">01</button>
+          <button type="button" data-zone="1" style="top: 44%; left: 38%;" class="hotspot-btn absolute -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full glass-panel-dark text-ice-white font-label text-label-sm font-bold flex items-center justify-center hover:border-electric-volt transition-colors">02</button>
+          <button type="button" data-zone="2" style="top: 66%; left: 48%;" class="hotspot-btn absolute -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full glass-panel-dark text-ice-white font-label text-label-sm font-bold flex items-center justify-center hover:border-electric-volt transition-colors">03</button>
+          <button type="button" data-zone="3" style="top: 52%; left: 62%;" class="hotspot-btn absolute -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full glass-panel-dark text-ice-white font-label text-label-sm font-bold flex items-center justify-center hover:border-electric-volt transition-colors">04</button>
+          <button type="button" data-zone="4" style="top: 38%; left: 74%;" class="hotspot-btn absolute -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full glass-panel-dark text-ice-white font-label text-label-sm font-bold flex items-center justify-center hover:border-electric-volt transition-colors">05</button>
+          <button type="button" data-zone="5" style="top: 72%; left: 78%;" class="hotspot-btn absolute -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full glass-panel-dark text-ice-white font-label text-label-sm font-bold flex items-center justify-center hover:border-electric-volt transition-colors">06</button>
+          <button type="button" data-zone="6" style="top: 32%; left: 88%;" class="hotspot-btn absolute -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full glass-panel-dark text-ice-white font-label text-label-sm font-bold flex items-center justify-center hover:border-electric-volt transition-colors">07</button>
+
+          <!-- Compact Floating Zone Info Panel -->
+          <div class="absolute bottom-gutter-lg left-gutter-lg z-20 max-w-md glass-panel-volt rounded-2xl p-gutter-lg">
+            <div class="flex items-center justify-between mb-gutter-xs">
+              <span id="zone-code" class="font-label text-label-sm uppercase text-electric-volt">ZONE 01 / 07</span>
+              <span class="font-label text-label-sm uppercase text-ice-white">INTERACTIVE FLOORPLAN</span>
+            </div>
+            <h3 id="zone-title" class="font-display text-headline-md uppercase text-ice-white mb-gutter-xs">STRENGTH ZONE</h3>
+            <p id="zone-desc" class="font-body text-body-sm text-ice-white">
+              Competition-calibrated power racks, custom matte-black plate-loaded machines, and Olympic lifting platforms.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         12 — WORLD-CLASS TRAINER SHOWCASE (Staggered Athlete Posters)
+    ========================================================== -->
+    <section id="trainers" class="relative bg-carbon-black py-section border-t border-outline">
+      <div class="max-w-[1440px] mx-auto px-page-margin">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-gutter-xl gap-gutter-md">
+          <div>
+            <span class="font-label text-label-md uppercase text-electric-volt block mb-gutter-sm">07 / COACHING ROSTER</span>
+            <h2 class="font-display text-display-xl uppercase text-ice-white leading-none">THE PEOPLE<br>BEHIND YOUR<br>PROGRESS.</h2>
+          </div>
+          <p class="font-body text-body-md text-titanium-silver max-w-sm">
+            Select any coach to inspect their training philosophy, specialisations, and verified credentials.
+          </p>
+        </div>
+
+        <!-- 4 Staggered Editorial Athlete Posters -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-start">
+          <!-- Trainer 1 -->
+          <article data-trainer="0" class="trainer-card group cursor-pointer relative bg-obsidian-black border border-outline overflow-hidden">
+            <div class="relative h-[440px] overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUoVRfz7CouJwlJH5QCbHfURFLXWfuARrnx3Gf9uLo25pngOebT4sP6tIF2K5NVT72p_lBeVYUAkfDlPXWihPdlz-_NK-t5Iz_0LJbK3vx6MUf1_5ZzuxIaJfi55xwU2xp9Y88GqdM7dRSaEp6W6jEdGlWkLLaTOvDPqslfPC_smaRs57hdtxY0GquLxBpAbIRlY8PaJlbUgkZBq3yNPRNLd1G89vbmsgFJseGZHt5zMoi" alt="Coach Vikram Rao portrait" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-surface-enter">
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian-black via-transparent to-transparent"></div>
+              <div class="absolute top-gutter-md right-gutter-md font-label text-label-sm uppercase text-electric-volt bg-obsidian-black/80 px-gutter-sm py-gutter-xs">11 YRS EXP</div>
+            </div>
+            <div class="p-gutter-lg border-t border-outline group-hover:bg-electric-volt group-hover:text-on-electric-volt transition-colors duration-state-change">
+              <span class="font-label text-label-sm uppercase text-titanium-silver group-hover:text-on-electric-volt block">HEAD STRENGTH COACH</span>
+              <div class="flex items-center justify-between mt-1">
+                <h3 class="font-display text-headline-md uppercase">VIKRAM RAO</h3>
+                <span class="font-label text-label-lg">↗</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Trainer 2 (Staggered Down) -->
+          <article data-trainer="1" class="trainer-card group cursor-pointer relative bg-obsidian-black border border-outline overflow-hidden lg:mt-12">
+            <div class="relative h-[440px] overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD1RIcd4674y2RbIFV2J8_ng-vxtsdQV1Fe8zYAwUuJ7miFoCFy4MClk1zxGv2i16mV3PAGU35gGSLDhCkiVJBUlQIOrGGCDIWKpR-y5D9ldlNEcLUMKSTxfkeZMslgfr6PuPXuzHvW1xVfK-_r598vyZAtg2VFjZGBd1MoweW9dM95ANRj5NNiLhv4nYCA4sqIhcMflwBR2SFHbGMxmUjs73r9w0S38pv3f_mSZLK-L190" alt="Coach Ananya Nair portrait" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-surface-enter">
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian-black via-transparent to-transparent"></div>
+              <div class="absolute top-gutter-md right-gutter-md font-label text-label-sm uppercase text-electric-volt bg-obsidian-black/80 px-gutter-sm py-gutter-xs">08 YRS EXP</div>
+            </div>
+            <div class="p-gutter-lg border-t border-outline group-hover:bg-electric-volt group-hover:text-on-electric-volt transition-colors duration-state-change">
+              <span class="font-label text-label-sm uppercase text-titanium-silver group-hover:text-on-electric-volt block">ATHLETIC CONDITIONING</span>
+              <div class="flex items-center justify-between mt-1">
+                <h3 class="font-display text-headline-md uppercase">ANANYA NAIR</h3>
+                <span class="font-label text-label-lg">↗</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Trainer 3 -->
+          <article data-trainer="2" class="trainer-card group cursor-pointer relative bg-obsidian-black border border-outline overflow-hidden">
+            <div class="relative h-[440px] overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAUedLRSQD66-0ifCkCHQ0h7SBhnONtr09eISMT8VbiykE3vky2eenSAmFWUIZbWy44aQMEwF6-7AOOQQz03gDH34EMcZdv3sSksuUqHc0HtMZB2K8Tc5ki1ptOu21ix3pgpuv8stn5Afr-czzTFI3pPGt55XdSq4SYXRaTiap189k9KMXYWFLdJqJesMmdN03RciX70d7ONl_TVxnj-fvc8ekE7vw6igFU6ClOklPBOM1j" alt="Coach Kabir Menon portrait" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-surface-enter">
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian-black via-transparent to-transparent"></div>
+              <div class="absolute top-gutter-md right-gutter-md font-label text-label-sm uppercase text-electric-volt bg-obsidian-black/80 px-gutter-sm py-gutter-xs">09 YRS EXP</div>
+            </div>
+            <div class="p-gutter-lg border-t border-outline group-hover:bg-electric-volt group-hover:text-on-electric-volt transition-colors duration-state-change">
+              <span class="font-label text-label-sm uppercase text-titanium-silver group-hover:text-on-electric-volt block">OLYMPIC LIFTING &amp; MOBILITY</span>
+              <div class="flex items-center justify-between mt-1">
+                <h3 class="font-display text-headline-md uppercase">KABIR MENON</h3>
+                <span class="font-label text-label-lg">↗</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Trainer 4 (Staggered Down) -->
+          <article data-trainer="3" class="trainer-card group cursor-pointer relative bg-obsidian-black border border-outline overflow-hidden lg:mt-12">
+            <div class="relative h-[440px] overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDvXH_Zk2pSUayj0IuqPk5XJEoEeAxq1fcN3UwWmxHWnjgzEEy3gpvOMBUv3WO4Bu3qdzA4mHdSgJ_msN9W1KGxN1x0Fyz9RvjcS4y6wSJ7CiBxT_ZDWw5xsRSDnThwt8X7iV_TtGi1ziBXJ3gxD2kEeObky-PNkZ_49aH-RHgpspImm7K7b0Wx510YxRhoed7GpWlqJw2HRBsjcOxVXEea_9uDI0fAashKVNUJHvZLeMtf" alt="Coach Rhea Kapoor portrait" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-surface-enter">
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian-black via-transparent to-transparent"></div>
+              <div class="absolute top-gutter-md right-gutter-md font-label text-label-sm uppercase text-electric-volt bg-obsidian-black/80 px-gutter-sm py-gutter-xs">07 YRS EXP</div>
+            </div>
+            <div class="p-gutter-lg border-t border-outline group-hover:bg-electric-volt group-hover:text-on-electric-volt transition-colors duration-state-change">
+              <span class="font-label text-label-sm uppercase text-titanium-silver group-hover:text-on-electric-volt block">BODY TRANSFORMATION</span>
+              <div class="flex items-center justify-between mt-1">
+                <h3 class="font-display text-headline-md uppercase">RHEA KAPOOR</h3>
+                <span class="font-label text-label-lg">↗</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         13 — EXTRAORDINARY MEMBERSHIP EXPERIENCE (Luxury Configurator)
+    ========================================================== -->
+    <section id="membership" class="relative bg-obsidian-black glass-ambient py-section border-t border-outline overflow-hidden">
+      <div class="absolute inset-0 z-0 pointer-events-none">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDk4nr1ofmv3oJWeTdpFBbPo1jVpsXJP34ynuppD7s3D4Rc52OG0yHgX5sDvFXgBJixq5O0bsJF1E1uylJsRdOTs1iMJ3VWGwPqRAR0P5HXw7WyZdSP25JYIXDZHHJO5h8WCXEzUqSpKFNctPFNfJ-EfSKA5GUegjsmP_cU-eYMNxmftAJW58tl4N5P0QjCISzlgaUcwrLT_w0Tl1XEfEGsyoGoVbs0isOwT-CtMjGWCDu-RwMq" alt class="w-full h-full object-cover opacity-25 grayscale">
+        <div class="absolute inset-0 bg-gradient-to-b from-obsidian-black/80 via-obsidian-black/45 to-obsidian-black/85"></div>
+      </div>
+      <div class="relative z-10 max-w-[1440px] mx-auto px-page-margin">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg mb-gutter-xl">
+          <div>
+            <span class="font-label text-label-md uppercase text-electric-volt block mb-gutter-sm">08 / MEMBERSHIP CONFIGURATOR</span>
+            <h2 class="font-display text-display-xl uppercase text-ice-white leading-none">CHOOSE YOUR<br>COMMITMENT.</h2>
+          </div>
+
+          <!-- Duration Selector Tabs -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+            <div role="tablist" aria-label="Membership duration" class="inline-flex rounded-full glass-panel-dark p-1.5 gap-1">
+              <button type="button" role="tab" aria-selected="true" data-duration="1" class="dur-tab rounded-full px-gutter-lg py-gutter-sm font-label text-label-md uppercase bg-electric-volt text-on-electric-volt transition-colors">01 MONTH</button>
+              <button type="button" role="tab" aria-selected="false" data-duration="3" class="dur-tab rounded-full px-gutter-lg py-gutter-sm font-label text-label-md uppercase text-ice-white hover:text-electric-volt transition-colors">03 MONTHS</button>
+              <button type="button" role="tab" aria-selected="false" data-duration="6" class="dur-tab rounded-full px-gutter-lg py-gutter-sm font-label text-label-md uppercase text-ice-white hover:text-electric-volt transition-colors">06 MONTHS</button>
+              <button type="button" role="tab" aria-selected="false" data-duration="12" class="dur-tab rounded-full px-gutter-lg py-gutter-sm font-label text-label-md uppercase text-ice-white hover:text-electric-volt transition-colors">12 MONTHS</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Three Physical Crystal Membership Passes -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg mb-gutter-xl">
+          <!-- FITONE CORE (Crystal Carbon) -->
+          <div data-plan="CORE" class="plan-pass pass-carbon rounded-3xl p-gutter-xl flex flex-col justify-between min-h-[340px] cursor-pointer hover:border-ice-white transition-all relative overflow-hidden">
+            <span class="absolute -right-4 -bottom-10 font-display text-[220px] leading-none text-outline-ghost pointer-events-none select-none">1</span>
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md uppercase text-ice-white">FITONE // CORE</span>
+              <span class="font-label text-label-sm uppercase text-ice-white">ID: F1-CORE-01</span>
+            </div>
+            <div class="my-gutter-lg">
+              <div class="font-display text-display-lg text-ice-white tabular-nums leading-none" id="price-core">₹1,499</div>
+              <span class="font-label text-label-sm uppercase text-ice-white">PER MONTH · FLOOR ACCESS</span>
+            </div>
+            <div class="flex items-center justify-between border-t border-ice-white/15 pt-gutter-md">
+              <span class="font-label text-label-sm uppercase text-ice-white" id="dur-label-core">01 MONTH PASS</span>
+              <span class="font-label text-label-md uppercase text-ice-white">SELECT PASS →</span>
+            </div>
+          </div>
+
+          <!-- FITONE PRO (Crystal Electric Volt) -->
+          <div data-plan="PRO" class="plan-pass glass-panel-volt rounded-3xl p-gutter-xl flex flex-col justify-between min-h-[340px] cursor-pointer transition-transform relative overflow-hidden">
+            <svg width="120" height="180" viewBox="0 0 120 180" aria-hidden="true" class="absolute -right-2 -bottom-6 pointer-events-none select-none opacity-25">
+              <polygon points="48,8 104,8 78,172 24,172 44,54 16,68 22,32" fill="none" stroke="#00E5A3" stroke-width="3"></polygon>
+            </svg>
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md uppercase text-electric-volt font-bold">FITONE // PRO</span>
+              <span class="font-label text-label-sm uppercase rounded-full bg-electric-volt text-on-electric-volt px-gutter-md py-gutter-xs">MOST CHOSEN</span>
+            </div>
+            <div class="my-gutter-lg">
+              <div class="font-display text-display-lg text-ice-white tabular-nums leading-none" id="price-pro">₹2,499</div>
+              <span class="font-label text-label-sm uppercase text-electric-volt">PER MONTH · FULL PERFORMANCE</span>
+            </div>
+            <div class="flex items-center justify-between border-t border-electric-volt/25 pt-gutter-md">
+              <span class="font-label text-label-sm uppercase text-ice-white" id="dur-label-pro">01 MONTH PASS</span>
+              <span class="font-label text-label-md uppercase text-electric-volt font-bold">SELECTED ✓</span>
+            </div>
+          </div>
+
+          <!-- FITONE ELITE (Crystal Titanium) -->
+          <div data-plan="ELITE" class="plan-pass pass-titanium rounded-3xl p-gutter-xl flex flex-col justify-between min-h-[340px] cursor-pointer hover:border-electric-volt transition-all relative overflow-hidden">
+            <span class="absolute -right-4 -bottom-10 font-display text-[220px] leading-none text-outline-ghost pointer-events-none select-none">1</span>
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md uppercase text-ice-white">FITONE // ELITE</span>
+              <span class="font-label text-label-sm uppercase text-electric-volt">1-ON-1 COACHING</span>
+            </div>
+            <div class="my-gutter-lg">
+              <div class="font-display text-display-lg text-ice-white tabular-nums leading-none" id="price-elite">₹4,999</div>
+              <span class="font-label text-label-sm uppercase text-ice-white">PER MONTH · ALL-INCLUSIVE</span>
+            </div>
+            <div class="flex items-center justify-between border-t border-ice-white/20 pt-gutter-md">
+              <span class="font-label text-label-sm uppercase text-ice-white" id="dur-label-elite">01 MONTH PASS</span>
+              <span class="font-label text-label-md uppercase text-ice-white">SELECT PASS →</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Minimal Architectural Comparison Rows -->
+        <div class="glass-panel-dark rounded-3xl px-gutter-xl py-gutter-md mb-gutter-xl">
+          <div class="grid grid-cols-12 py-gutter-md border-b border-ice-white/15 font-label text-label-sm uppercase text-ice-white">
+            <div class="col-span-6">BENEFIT &amp; POLICY</div>
+            <div class="col-span-2 text-center">CORE</div>
+            <div class="col-span-2 text-center text-electric-volt">PRO</div>
+            <div class="col-span-2 text-center">ELITE</div>
+          </div>
+          <div class="grid grid-cols-12 py-gutter-md border-b border-ice-white/10 font-body text-body-sm">
+            <div class="col-span-6 text-ice-white">24/7 Strength &amp; Conditioning Floor Access</div>
+            <div class="col-span-2 text-center text-ice-white">Included</div>
+            <div class="col-span-2 text-center text-electric-volt">Included</div>
+            <div class="col-span-2 text-center text-ice-white">Priority</div>
+          </div>
+          <div class="grid grid-cols-12 py-gutter-md border-b border-ice-white/10 font-body text-body-sm">
+            <div class="col-span-6 text-ice-white">Personal Training Sessions &amp; Form Audits</div>
+            <div class="col-span-2 text-center text-titanium-silver">Floor Support</div>
+            <div class="col-span-2 text-center text-electric-volt">2 / Month</div>
+            <div class="col-span-2 text-center text-ice-white">12 / Month</div>
+          </div>
+          <div class="grid grid-cols-12 py-gutter-md border-b border-ice-white/10 font-body text-body-sm">
+            <div class="col-span-6 text-ice-white">Body Composition &amp; Nutrition Consultation</div>
+            <div class="col-span-2 text-center text-titanium-silver">Initial Scan</div>
+            <div class="col-span-2 text-center text-electric-volt">Monthly</div>
+            <div class="col-span-2 text-center text-ice-white">Bi-Weekly + Custom Plan</div>
+          </div>
+          <div class="grid grid-cols-12 py-gutter-md font-body text-body-sm">
+            <div class="col-span-6 text-ice-white">Locker Access, Freeze Policy &amp; Registration</div>
+            <div class="col-span-2 text-center text-titanium-silver">Day Locker · ₹999 Reg</div>
+            <div class="col-span-2 text-center text-electric-volt">Dedicated · 15d Freeze</div>
+            <div class="col-span-2 text-center text-ice-white">Private · 30d Freeze · ₹0 Reg</div>
+          </div>
+        </div>
+
+        <!-- Dynamic Membership Summary Bar -->
+        <div class="glass-panel-volt rounded-3xl p-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm uppercase text-electric-volt">DYNAMIC SUMMARY · EXCL. APPLICABLE GST</span>
+            <div class="font-display text-headline-lg uppercase text-ice-white" id="summary-headline">FITONE PRO · 01 MONTH — ₹2,499</div>
+            <span class="font-body text-body-sm text-ice-white" id="summary-savings">Switch to 06 or 12 months to unlock up to 20% commitment savings.</span>
+          </div>
+          <a id="membership-wa-cta" href="https://wa.me/919876543210?text=Hello%20FitOne%20Team!%20I%20would%20like%20the%20FITONE%20PRO%20(01%20Month)%20membership." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm liquid-btn-volt rounded-full text-on-electric-volt px-gutter-xl py-gutter-md font-label text-label-lg uppercase hover:scale-105 transition-transform shrink-0">
+            <span>GET THIS MEMBERSHIP ON WHATSAPP ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         14 — MEMBER TRANSFORMATION EXPERIENCE (Draggable Divider)
+    ========================================================== -->
+    <section id="transformations" class="relative bg-carbon-black py-section border-t border-outline">
+      <div class="max-w-[1440px] mx-auto px-page-margin">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-gutter-xl gap-gutter-md">
+          <div>
+            <span class="font-label text-label-md uppercase text-electric-volt block mb-gutter-sm">09 / VERIFIED MEMBER JOURNEYS</span>
+            <h2 class="font-display text-display-xl uppercase text-ice-white leading-none">THE PROOF<br>IS IN THE<br>PROGRESS.</h2>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <button id="trans-prev" type="button" class="px-gutter-lg py-gutter-sm liquid-btn-clear rounded-full font-label text-label-md uppercase hover:border-electric-volt text-ice-white">← PREV STORY</button>
+            <button id="trans-next" type="button" class="px-gutter-lg py-gutter-sm liquid-btn-clear rounded-full font-label text-label-md uppercase hover:border-electric-volt text-ice-white">NEXT STORY →</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-12 gap-gutter-xl items-center">
+          <!-- Interactive Before/After Comparison Slider -->
+          <div class="col-span-12 lg:col-span-6">
+            <div id="compare-container" class="relative w-full h-[540px] rounded-3xl overflow-hidden border border-ice-white/20 select-none">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDk4SW0wnJUDspfPRmEudfO-cipCTjO14CoHRF1agKYJEr2t0IJJbOhydmzAbzvroM6P5ea4D0jbWvIiA5YLqVKtRbuvqnLkoRYKeN45c81OEFy1e0Gv9wtaqkdkD9ZOik8cRY4LmtzLuUjmSausMT3stLytAexXVtFW2KEVyuoDcrSfjOJYEdwa19iWvQToQCI35pLauww9I9hg56XCe2-33Tw6Ytj-59gXPyPXL76f4_WUJbz0JZkow" alt="Day 120 transformation" class="absolute inset-0 w-full h-full object-cover">
+              <div id="before-clip" class="absolute inset-0 overflow-hidden" style="width: 50%;">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAo-BaOBpCsug8GwvYgh8Reyk_F4P2xg2IcDgKRauf6Zh4IdL2pzUCN-7J4W4cl61wzPHdx1rWNoD0Dm5qWCR6BywdtCxwTmVms46IrrDNS6ft-fQqYeyklgsXDjB7ShMDD_ha5fchvH_7D5_YXGscjomDDFlkcVRV8c_s8lhEIJlnWXDk7_WR-omgys2MkkJlaeSl4Mc9U1gfqHZ1LRBQW_MDrmnHGYfc_S0ToXkHb2R6xpGJnoxupJao" alt="Day 01 starting point" class="w-full h-full object-cover max-w-none" style="width: 640px; height: 540px;">
+              </div>
+              <!-- Electric Lime Vertical Divider -->
+              <div id="compare-divider" class="absolute top-0 bottom-0 w-1 bg-electric-volt cursor-ew-resize" style="left: 50%;">
+                <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-10 h-10 rounded-full liquid-btn-volt text-on-electric-volt flex items-center justify-center font-label text-label-sm font-bold">⇄</div>
+              </div>
+              <span class="absolute top-gutter-md left-gutter-md glass-panel-dark rounded-full px-gutter-md py-gutter-xs font-label text-label-sm text-ice-white">DAY 01</span>
+              <span class="absolute top-gutter-md right-gutter-md liquid-btn-volt rounded-full px-gutter-md py-gutter-xs font-label text-label-sm text-on-electric-volt font-bold">DAY 120</span>
+            </div>
+          </div>
+
+          <!-- Story & Timeline -->
+          <div class="col-span-12 lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex items-center gap-gutter-md font-label text-label-md text-electric-volt tabular-nums">
+              <span>DAY 01</span>
+              <span class="flex-1 h-0.5 bg-outline relative"><span class="absolute left-0 top-0 bottom-0 w-3/4 bg-electric-volt"></span></span>
+              <span id="trans-days">DAY 120</span>
+            </div>
+
+            <h3 id="trans-name" class="font-display text-headline-lg uppercase text-ice-white">ARJUN VERMA · 120 DAYS</h3>
+            <p id="trans-quote" class="font-body text-body-lg text-ice-white text-pretty">
+              &#34;Walking into FitOne at 5:30 AM felt intimidating for the first week. By week twelve, structured strength blocks and Vikram&#39;s coaching completely rewired my discipline.&#34;
+            </p>
+
+            <div class="grid grid-cols-2 gap-gutter-md border-y border-outline py-gutter-lg">
+              <div>
+                <span class="font-label text-label-sm uppercase text-titanium-silver block">PROGRAM</span>
+                <span id="trans-prog" class="font-title text-title-lg text-ice-white">Strength &amp; Recomp</span>
+              </div>
+              <div>
+                <span class="font-label text-label-sm uppercase text-titanium-silver block">COACH</span>
+                <span id="trans-coach" class="font-title text-title-lg text-electric-volt">Vikram Rao</span>
+              </div>
+            </div>
+
+            <p class="font-label text-label-sm uppercase text-titanium-silver">
+              INDIVIDUAL RESULTS VARY BASED ON CONSISTENCY, NUTRITION &amp; TRAINING ADHERENCE.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         15 — FITONE LAB (Technical Graphite Calculators)
+    ========================================================== -->
+    <section id="lab" class="relative bg-graphite-grey glass-ambient py-section border-t border-outline arch-grid overflow-hidden">
+      <div class="absolute inset-0 z-0 pointer-events-none">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBcmD_udMs40itUCEoNldw9nAjFY_twOZEMqM6ZbWLWwibX62W6oYQAomSysxKQRYfncnO0DUV1roxRXXNb02Jap71OWVzBqbj-ijVwZe4J2OkXcZx6ou78cKfvtWop4cAnYqAlibSn5qpydi-Oew2VNQiyrqsJE8aBEZf0k6_l49tR1eDOTEf02IbKBCl8T-Bne52_YsEIu61SMikwRUMyvf5O290AmYHBJQXXlPm1HCyPWUBe6Q" alt class="w-full h-full object-cover opacity-20 grayscale">
+        <div class="absolute inset-0 bg-gradient-to-b from-obsidian-black/75 via-obsidian-black/45 to-obsidian-black/85"></div>
+      </div>
+      <div class="relative z-10 max-w-[1440px] mx-auto px-page-margin">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-gutter-xl gap-gutter-md">
+          <div>
+            <span class="font-label text-label-md uppercase text-electric-volt block mb-gutter-sm">10 / FITONE LAB DIAGNOSTICS</span>
+            <h2 class="font-display text-display-xl uppercase text-ice-white leading-none">KNOW YOUR<br>NUMBERS.</h2>
+          </div>
+          <a href="#whatsapp-enquiry" class="inline-flex items-center gap-gutter-sm liquid-btn-volt rounded-full text-on-electric-volt px-gutter-xl py-gutter-md font-label text-label-lg uppercase hover:scale-105 transition-transform">
+            <span>TALK TO A FITNESS EXPERT ↗</span>
+          </a>
+        </div>
+
+        <div class="glass-panel-dark rounded-3xl p-gutter-xl grid grid-cols-12 gap-gutter-xl">
+          <!-- Left: Tool Selector & Interactive Sliders -->
+          <div class="col-span-12 lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap gap-gutter-sm border-b border-ice-white/15 pb-gutter-md">
+              <button type="button" data-lab="bmi" class="lab-tab px-gutter-md py-gutter-sm font-label text-label-sm uppercase bg-electric-volt text-on-electric-volt">BMI</button>
+              <button type="button" data-lab="calories" class="lab-tab px-gutter-md py-gutter-sm font-label text-label-sm uppercase border border-ice-white/15 text-titanium-silver hover:text-ice-white">DAILY CALORIES</button>
+              <button type="button" data-lab="protein" class="lab-tab px-gutter-md py-gutter-sm font-label text-label-sm uppercase border border-ice-white/15 text-titanium-silver hover:text-ice-white">PROTEIN</button>
+              <button type="button" data-lab="hydration" class="lab-tab px-gutter-md py-gutter-sm font-label text-label-sm uppercase border border-ice-white/15 text-titanium-silver hover:text-ice-white">HYDRATION</button>
+              <button type="button" data-lab="onerm" class="lab-tab px-gutter-md py-gutter-sm font-label text-label-sm uppercase border border-ice-white/15 text-titanium-silver hover:text-ice-white">1-REP MAX</button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+              <label data-component-id="slider-continuous" data-component-type="slider" data-component-variant="continuous" class="flex flex-col gap-gutter-sm">
+                <div class="flex justify-between font-label text-label-sm uppercase">
+                  <span class="text-titanium-silver">WEIGHT (KG)</span>
+                  <span id="lab-weight-val" class="text-electric-volt tabular-nums">76 KG</span>
+                </div>
+                <input id="lab-weight" type="range" min="40" max="150" value="76" class="w-full accent-electric-volt bg-industrial-grey h-1 cursor-pointer">
+              </label>
+
+              <label data-component-id="slider-continuous" data-component-type="slider" data-component-variant="continuous" class="flex flex-col gap-gutter-sm">
+                <div class="flex justify-between font-label text-label-sm uppercase">
+                  <span class="text-titanium-silver">HEIGHT (CM)</span>
+                  <span id="lab-height-val" class="text-electric-volt tabular-nums">178 CM</span>
+                </div>
+                <input id="lab-height" type="range" min="140" max="210" value="178" class="w-full accent-electric-volt bg-industrial-grey h-1 cursor-pointer">
+              </label>
+
+              <label data-component-id="slider-continuous" data-component-type="slider" data-component-variant="continuous" class="flex flex-col gap-gutter-sm">
+                <div class="flex justify-between font-label text-label-sm uppercase">
+                  <span class="text-titanium-silver">TRAINING DAYS / WK</span>
+                  <span id="lab-days-val" class="text-electric-volt tabular-nums">4 DAYS</span>
+                </div>
+                <input id="lab-days" type="range" min="1" max="7" value="4" class="w-full accent-electric-volt bg-industrial-grey h-1 cursor-pointer">
+              </label>
+
+              <label data-component-id="slider-continuous" data-component-type="slider" data-component-variant="continuous" class="flex flex-col gap-gutter-sm">
+                <div class="flex justify-between font-label text-label-sm uppercase">
+                  <span class="text-titanium-silver">WORKING LIFT (KG)</span>
+                  <span id="lab-lift-val" class="text-electric-volt tabular-nums">100 KG × 5</span>
+                </div>
+                <input id="lab-lift" type="range" min="20" max="250" value="100" class="w-full accent-electric-volt bg-industrial-grey h-1 cursor-pointer">
+              </label>
+            </div>
+          </div>
+
+          <!-- Right: Live Telemetry Readout -->
+          <div class="col-span-12 lg:col-span-5 glass-panel p-gutter-xl flex flex-col justify-between gap-gutter-md">
+            <span id="lab-output-label" class="font-label text-label-sm uppercase text-electric-volt">ESTIMATED ADULT BMI</span>
+            <div id="lab-output-value" class="font-display text-display-xl text-ice-white tabular-nums leading-none">24.0</div>
+            <p id="lab-output-note" class="font-body text-body-sm text-titanium-silver">
+              Educational estimate only. Pair biometric numbers with a coach-led InBody &amp; movement screen at FITONE.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         16 — COMMUNITY AND SOCIAL EXPERIENCE (Editorial Wall)
+    ========================================================== -->
+    <section id="community" class="relative bg-obsidian-black py-section border-t border-outline">
+      <div class="max-w-[1440px] mx-auto px-page-margin">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-gutter-xl gap-gutter-md">
+          <div>
+            <span class="font-label text-label-md uppercase text-electric-volt block mb-gutter-sm">11 / @FITONE.PERFORMANCE</span>
+            <h2 class="font-display text-display-xl uppercase text-ice-white leading-none">THIS IS<br>OUR CULTURE.</h2>
+          </div>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm liquid-btn-clear rounded-full text-ice-white px-gutter-xl py-gutter-md font-label text-label-lg uppercase hover:border-electric-volt hover:text-electric-volt transition-colors">
+            <span>FOLLOW @FITONE ON INSTAGRAM ↗</span>
+          </a>
+        </div>
+
+        <!-- Irregular Magazine-Style Photography Wall -->
+        <div class="grid grid-cols-12 gap-gutter-md items-stretch">
+          <div class="col-span-12 md:col-span-5 relative rounded-2xl overflow-hidden border border-ice-white/15 h-[420px]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD-g7FuQOdd65f3HeqGHueQPmSsuFYWXmznQpUs3Mr9y4htXc3hD1ckRuHDCNNYek0Ca7t-6FbXNzmndwGPre4CjcEZFoO1Tug1aP33W9REHbgDM8y8vwvoC9q1_5AhXSqCHUN8Q-GTWDWyQqH5rX7cNZ1lgeCHrzP_r4Wc6KdelQO_0CfWaRwyxzC3at8ZGdgM8bvwNq2uHk8xEw_EdK7hyXjmhxX5flsUVYfIA7oa7jhgmsZY2rsbYw8" alt="Saturday morning heavy squat session" class="w-full h-full object-cover">
+            <div class="absolute bottom-gutter-md left-gutter-md glass-panel-dark rounded-full px-gutter-md py-gutter-xs font-label text-label-sm uppercase text-electric-volt">SATURDAY BARBELL CLUB</div>
+          </div>
+          <div class="col-span-12 md:col-span-4 relative rounded-2xl overflow-hidden border border-ice-white/15 h-[420px]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBzEqIvO9nTmdnIXM3cq1x3RoQRxXixT6PaNLOQ9w3gLPgbEdvVueX4ZAzGeO7NL0HQQZNYkAcPrs-hiDjn9Kpe_ELmGimpB72QCRU2NSwAomlgn2zAcMEcFSz2QM9ARUXkKWEsdQoKvgfDrAY_IZESy4KEj25RWytzCcybhO_B0DPR2II4fWzSe4PVS36nd19Lyi0ewxzayLy-rU277g_roOr3VBFhie5wJvyGY39A71MfzRcvXDJhPaqeI8Dj" alt="Team sled sprint challenge" class="w-full h-full object-cover">
+            <div class="absolute bottom-gutter-md left-gutter-md glass-panel-dark rounded-full px-gutter-md py-gutter-xs font-label text-label-sm uppercase text-ice-white">HYROX PREP ENGINE</div>
+          </div>
+          <div class="col-span-12 md:col-span-3 flex flex-col gap-gutter-md h-[420px]">
+            <div class="relative flex-1 rounded-2xl overflow-hidden border border-ice-white/15">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA6xyPaWGw95ELaoI5egl9YXMXfs9O60jQoSVoKFrHHN2eqkPzSU2w4GIrpI8NppiZ9Rc62D_dhY_ynqP0uWNuFBvJitEhMZ3InzdXuOzhFvlQkAg8ZLHq3Iaody7l5WucihREqnf2EgOhamg4gDaewqUTBzs0B6tUft9pu5CgzLaAof924iNVc0wCclF9mYk1cM8-kBPVZR9swDnis_oDNSRx_HWB5HAqki-zk660ZBO6oEubHdw" alt="05:30 AM crew" class="w-full h-full object-cover">
+            </div>
+            <div class="bg-electric-volt text-on-electric-volt rounded-2xl p-gutter-lg flex flex-col justify-between">
+              <span class="font-label text-label-sm uppercase">COMMUNITY CHALLENGE</span>
+              <span class="font-display text-headline-md uppercase leading-tight">100K METER ROW · THIS SUNDAY</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         17 — HIGH-CONVERSION WHATSAPP EXPERIENCE (Electric Volt Band)
+    ========================================================== -->
+    <section id="whatsapp-enquiry" class="relative bg-electric-volt text-on-electric-volt py-section overflow-hidden">
+      <div class="max-w-[1440px] mx-auto px-page-margin grid grid-cols-12 gap-gutter-xl items-start">
+        <div class="col-span-12 lg:col-span-5 flex flex-col gap-gutter-lg">
+          <span class="font-label text-label-md uppercase font-bold">12 / DIRECT CONCIERGE</span>
+          <h2 class="font-display text-display-xl uppercase leading-none">YOUR NEXT<br>VERSION<br>STARTS HERE.</h2>
+          <p class="font-body text-body-lg text-on-electric-volt/85">
+            Configure your trial or membership enquiry in three quick steps. Review your personalised message and send directly via WhatsApp—no forms lost in a database.
+          </p>
+        </div>
+
+        <!-- 3-Step Interactive Enquiry Builder -->
+        <div class="col-span-12 lg:col-span-7 glass-panel-dark rounded-3xl text-ice-white p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <div>
+              <label for="wa-goal" class="font-label text-label-sm uppercase text-ice-white block mb-gutter-xs">STEP 01 — YOUR GOAL</label>
+              <select id="wa-goal" class="w-full bg-carbon-black/75 border border-ice-white/15 rounded-xl text-ice-white font-body text-body-sm p-gutter-sm focus:border-electric-volt">
+                <option value="Strength &amp; Muscle Gain">Strength &amp; Muscle Gain</option>
+                <option value="Fat Loss &amp; Conditioning">Fat Loss &amp; Conditioning</option>
+                <option value="Body Transformation">Body Transformation</option>
+                <option value="Athletic Performance">Athletic Performance</option>
+              </select>
+            </div>
+            <div>
+              <label for="wa-plan" class="font-label text-label-sm uppercase text-ice-white block mb-gutter-xs">STEP 02 — MEMBERSHIP PLAN</label>
+              <select id="wa-plan" class="w-full bg-carbon-black/75 border border-ice-white/15 rounded-xl text-ice-white font-body text-body-sm p-gutter-sm focus:border-electric-volt">
+                <option value="FITONE PRO (6 Months)">FITONE PRO (6 Months)</option>
+                <option value="FITONE CORE (3 Months)">FITONE CORE (3 Months)</option>
+                <option value="FITONE ELITE (12 Months)">FITONE ELITE (12 Months)</option>
+              </select>
+            </div>
+            <div>
+              <label for="wa-name" class="font-label text-label-sm uppercase text-ice-white block mb-gutter-xs">STEP 03 — YOUR NAME</label>
+              <input id="wa-name" type="text" placeholder="e.g. Rohan Mehta" class="w-full bg-carbon-black/75 border border-ice-white/15 rounded-xl text-ice-white font-body text-body-sm p-gutter-sm focus:border-electric-volt">
+            </div>
+            <div>
+              <label for="wa-time" class="font-label text-label-sm uppercase text-ice-white block mb-gutter-xs">PREFERRED TRAINING TIME</label>
+              <select id="wa-time" class="w-full bg-carbon-black/75 border border-ice-white/15 rounded-xl text-ice-white font-body text-body-sm p-gutter-sm focus:border-electric-volt">
+                <option value="06:00 AM – 09:00 AM">06:00 AM – 09:00 AM</option>
+                <option value="05:00 PM – 09:00 PM">05:00 PM – 09:00 PM</option>
+                <option value="Weekend Visit">Weekend Visit</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="glass-panel rounded-2xl p-gutter-md">
+            <span class="font-label text-label-sm uppercase text-ice-white block mb-gutter-xs">LIVE WHATSAPP MESSAGE PREVIEW</span>
+            <p id="wa-preview" class="font-label text-label-sm text-ice-white whitespace-pre-line leading-relaxed"></p>
+          </div>
+
+          <a id="wa-submit-link" href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm liquid-btn-volt rounded-full text-on-electric-volt px-gutter-xl py-gutter-md font-label text-label-lg uppercase hover:scale-105 transition-transform">
+            <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+            <span>CONTINUE TO WHATSAPP ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         18 — LOCATION AND VISIT EXPERIENCE (Split Screen)
+    ========================================================== -->
+    <section id="location" class="relative bg-obsidian-black border-t border-outline">
+      <div class="max-w-[1440px] mx-auto grid grid-cols-12">
+        <!-- Left: Dark Architectural Location Map -->
+        <div class="col-span-12 lg:col-span-6 bg-carbon-black border-r border-outline min-h-[480px] relative arch-grid flex items-center justify-center p-gutter-xl">
+          <div class="relative flex flex-col items-center gap-gutter-md">
+            <div class="w-16 h-16 rounded-2xl liquid-btn-volt text-on-electric-volt flex items-center justify-center font-display text-headline-md">F1</div>
+            <div class="glass-panel-volt rounded-2xl px-gutter-lg py-gutter-md text-center">
+              <span class="font-label text-label-sm uppercase text-electric-volt block">FITONE FLAGSHIP CENTRE</span>
+              <span class="font-body text-body-sm text-ice-white">100 Feet Road, Indiranagar · Bengaluru</span>
+            </div>
+          </div>
+          <span class="absolute bottom-gutter-md left-gutter-md font-label text-label-sm uppercase text-titanium-silver">VALET &amp; BASEMENT PARKING AVAILABLE</span>
+        </div>
+
+        <!-- Right: Large Typography & Contact Telemetry -->
+        <div class="col-span-12 lg:col-span-6 p-page-margin flex flex-col justify-between gap-gutter-xl">
+          <div>
+            <span class="font-label text-label-md uppercase text-electric-volt block mb-gutter-sm">13 / VISIT THE GYM</span>
+            <h2 class="font-display text-display-lg uppercase text-ice-white leading-none">YOUR TRAINING<br>GROUND AWAITS.</h2>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-lg border-y border-outline py-gutter-lg">
+            <div>
+              <span class="font-label text-label-sm uppercase text-titanium-silver block">MON – SAT</span>
+              <span class="font-title text-title-lg text-ice-white tabular-nums">05:00 – 23:00</span>
+            </div>
+            <div>
+              <span class="font-label text-label-sm uppercase text-titanium-silver block">SUNDAY</span>
+              <span class="font-title text-title-lg text-ice-white tabular-nums">06:30 – 20:00</span>
+            </div>
+            <div>
+              <span class="font-label text-label-sm uppercase text-titanium-silver block">DIRECT LINE</span>
+              <span class="font-title text-title-lg text-electric-volt tabular-nums">+91 98765 43210</span>
+            </div>
+            <div class="min-w-0">
+              <span class="font-label text-label-sm uppercase text-titanium-silver block">EMAIL</span>
+              <span class="font-body text-body-md text-ice-white break-all">concierge@fitone.club</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-gutter-md">
+            <a href="#whatsapp-enquiry" class="inline-flex items-center gap-gutter-sm liquid-btn-volt rounded-full text-on-electric-volt px-gutter-lg py-gutter-md font-label text-label-md uppercase hover:scale-105 transition-transform">
+              <span>SCHEDULE A VISIT ↗</span>
+            </a>
+            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm liquid-btn-clear rounded-full text-ice-white px-gutter-lg py-gutter-md font-label text-label-md uppercase hover:border-electric-volt hover:text-electric-volt transition-colors">
+              <span>GET DIRECTIONS →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         19 — SIGNATURE FINAL SECTION
+    ========================================================== -->
+    <section class="relative min-h-[720px] w-full bg-obsidian-black overflow-hidden flex items-center justify-center text-center border-t border-outline">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIRGoUlKlLURfQkRSpqjHPc37gLpbh54km-vhZZqGktegh8aIqO9tlu84ilvv229whVfXOKc6fha-JXZS48zBZZ5QLWznYWegwsNZP8gTM6CEi6etEPzcUF1dZOetn9nJI6h5mkIJ4BEqxG4WrPPd890HZtxOz7X02MmJTKjQ7IDn_eXwEPk9fQnTnvW33TlJITiO7OGX-LrkI8eGfavhgAyIrKEvZZAhS1wfHWrdD_zvvo9ceiQQGHQ" alt="Athlete facing overhead light inside FITONE" class="absolute inset-0 w-full h-full object-cover opacity-55">
+      <div class="absolute inset-0 bg-gradient-to-t from-obsidian-black via-obsidian-black/50 to-obsidian-black/75"></div>
+
+      <div class="relative z-10 max-w-4xl mx-auto px-page-margin flex flex-col items-center gap-gutter-lg">
+        <span class="font-label text-label-md uppercase text-electric-volt">THE FINAL DECISION</span>
+        <h2 class="font-display text-display-hero uppercase text-ice-white leading-none">
+          ONE DAY.<br>
+          <span class="text-outline-white">OR DAY ONE.</span>
+        </h2>
+        <p class="font-label text-label-lg uppercase text-ice-white">THE CHOICE IS YOURS.</p>
+        <a href="#whatsapp-enquiry" class="inline-flex items-center gap-gutter-sm liquid-btn-volt rounded-full text-on-electric-volt px-gutter-xl py-gutter-md font-label text-label-lg uppercase hover:scale-105 transition-transform mt-gutter-md">
+          <span>MAKE TODAY DAY ONE ↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER WITH FULL-WIDTH FITONE WORDMARK
+  ========================================================== -->
+  <footer class="bg-obsidian-black border-t border-outline pt-gutter-xl pb-gutter-lg">
+    <div class="max-w-[1440px] mx-auto px-page-margin">
+      <div class="grid grid-cols-12 gap-gutter-lg pb-gutter-xl border-b border-outline font-label text-label-sm uppercase text-titanium-silver">
+        <div class="col-span-12 md:col-span-4 flex flex-col gap-gutter-sm">
+          <span class="text-ice-white">FITONE PERFORMANCE CENTRE</span>
+          <span>100 FEET ROAD, INDIRANAGAR, BENGALURU</span>
+        </div>
+        <div class="col-span-6 md:col-span-4 flex flex-col gap-gutter-sm">
+          <a href="#programs" class="hover:text-electric-volt">TRAINING PROGRAMS</a>
+          <a href="#trainers" class="hover:text-electric-volt">COACHING ROSTER</a>
+          <a href="#membership" class="hover:text-electric-volt">MEMBERSHIP PASSES</a>
+        </div>
+        <div class="col-span-6 md:col-span-4 flex flex-col gap-gutter-sm md:items-end">
+          <a href="#hero" class="text-electric-volt hover:text-ice-white">BACK TO TOP ↑</a>
+          <span>PRIVACY POLICY · TERMS · FREEZE POLICY</span>
+        </div>
+      </div>
+
+      <!-- Enormous Full-Width FITONE Wordmark -->
+      <div class="pt-gutter-xl overflow-hidden select-none text-center">
+        <div class="font-display text-[220px] leading-none tracking-tight text-ice-white uppercase">
+          FIT<span class="text-electric-volt">O</span>NE
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Trainer Profile & Credentials Modal -->
+  <div id="trainer-modal" hidden class="fixed inset-0 z-50 bg-obsidian-black/95 flex items-center justify-center p-gutter-xl">
+    <div class="bg-carbon-black border border-electric-volt max-w-3xl w-full p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-start justify-between border-b border-outline pb-gutter-md">
+        <div>
+          <span id="tm-role" class="font-label text-label-sm uppercase text-electric-volt">HEAD STRENGTH COACH</span>
+          <h3 id="tm-name" class="font-display text-headline-lg uppercase text-ice-white">VIKRAM RAO</h3>
+        </div>
+        <button id="tm-close" type="button" class="font-label text-label-md uppercase text-titanium-silver hover:text-ice-white">CLOSE ✕</button>
+      </div>
+      <p id="tm-bio" class="font-body text-body-md text-ice-white"></p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md border-t border-outline pt-gutter-md">
+        <div class="bg-obsidian-black border border-outline p-gutter-md">
+          <span class="font-label text-label-sm uppercase text-electric-volt block mb-1">VERIFIED CREDENTIAL 01</span>
+          <span id="tm-cert1" class="font-body text-body-sm text-ice-white">CSCS — National Strength &amp; Conditioning Association</span>
+        </div>
+        <div class="bg-obsidian-black border border-outline p-gutter-md">
+          <span class="font-label text-label-sm uppercase text-electric-volt block mb-1">VERIFIED CREDENTIAL 02</span>
+          <span id="tm-cert2" class="font-body text-body-sm text-ice-white">EXOS Performance Specialist (XPS)</span>
+        </div>
+      </div>
+      <div class="flex justify-end">
+        <a id="tm-wa" href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm bg-electric-volt text-on-electric-volt px-gutter-xl py-gutter-md font-label text-label-lg uppercase hover:bg-ice-white transition-colors cut-12">
+          <span id="tm-cta-text">TRAIN WITH VIKRAM ↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       CLIENT-SIDE INTERACTIVITY (Zero external deps)
+  ========================================================== -->
+  <script data-stitch-original-script="0413faf1528cbbd5===../../images/program_conditioning.jpg|||12462d559ccc448a===../../images/program_strength.jpg|||55e246dbe183d230===../../images/goal_strength.jpg|||0413faf1528cbbd5===../../images/program_conditioning.jpg|||9bedcdff00ae51d4===../../images/transform_after.jpg|||643545ef514f01e5===../../images/program_mobility.jpg|||12462d559ccc448a===../../images/program_strength.jpg|||fa92d3ae278bbd8a===../../images/story_coaching.jpg|||0413faf1528cbbd5===../../images/program_conditioning.jpg|||ec5dd04d7aeb18ee===../../images/story_morning.jpg|||1adcf30c8ab51c97===../../images/hero_athlete.jpg|||0413faf1528cbbd5===../../images/program_conditioning.jpg|||55e246dbe183d230===../../images/goal_strength.jpg|||af16711d53525f4f===../../images/trainer_2.jpg|||643545ef514f01e5===../../images/program_mobility.jpg|||12462d559ccc448a===../../images/program_strength.jpg">
+    (function () {
+      // 1. Signature Intro (< 1.5s, skippable, once per session)
+      const intro = document.getElementById('intro-overlay');
+      const skipBtn = document.getElementById('skip-intro-btn');
+      function hideIntro() {
+        if (!intro) return;
+        intro.style.opacity = '0';
+        setTimeout(() => { intro.hidden = true; }, 320);
+        try { sessionStorage.setItem('fitone_intro_seen', '1'); } catch (e) {}
+      }
+      try {
+        if (sessionStorage.getItem('fitone_intro_seen') === '1') {
+          intro.hidden = true;
+        } else {
+          setTimeout(hideIntro, 1300);
+        }
+      } catch (e) {
+        setTimeout(hideIntro, 1300);
+      }
+      if (skipBtn) skipBtn.addEventListener('click', hideIntro);
+
+      // 2. Floating Nav Capsule Scroll State
+      const nav = document.getElementById('main-nav');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 60) {
+          nav.classList.add('shadow-2xl');
+        } else {
+          nav.classList.remove('shadow-2xl');
+        }
+      });
+
+      // 3. Interactive Fitness Goal Configurator
+      const goals = [
+        { img: 'https://lh3.googleusercontent.com/aida/ALJJyrBzEqIvO9nTmdnIXM3cq1x3RoQRxXixT6PaNLOQ9w3gLPgbEdvVueX4ZAzGeO7NL0HQQZNYkAcPrs-hiDjn9Kpe_ELmGimpB72QCRU2NSwAomlgn2zAcMEcFSz2QM9ARUXkKWEsdQoKvgfDrAY_IZESy4KEj25RWytzCcybhO_B0DPR2II4fWzSe4PVS36nd19Lyi0ewxzayLy-rU277g_roOr3VBFhie5wJvyGY39A71MfzRcvXDJhPaqeI8Dj', badge: 'RECOMMENDED: FITONE PRO PASS', progs: 'HIIT · METABOLIC · NUTRITION', desc: 'High-output metabolic conditioning paired with sustainable caloric periodisation and bi-weekly body composition tracking.', wa: 'Fat%20Loss' },
+        { img: 'https://lh3.googleusercontent.com/aida/ALJJyrD-g7FuQOdd65f3HeqGHueQPmSsuFYWXmznQpUs3Mr9y4htXc3hD1ckRuHDCNNYek0Ca7t-6FbXNzmndwGPre4CjcEZFoO1Tug1aP33W9REHbgDM8y8vwvoC9q1_5AhXSqCHUN8Q-GTWDWyQqH5rX7cNZ1lgeCHrzP_r4Wc6KdelQO_0CfWaRwyxzC3at8ZGdgM8bvwNq2uHk8xEw_EdK7hyXjmhxX5flsUVYfIA7oa7jhgmsZY2rsbYw8', badge: 'RECOMMENDED: FITONE PRO PASS', progs: 'HYPERTROPHY · BARBELL · RECOVERY', desc: 'Progressive overload hypertrophy blocks engineered around compound barbell mechanics and targeted volume.', wa: 'Muscle%20Gain' },
+        { img: 'https://lh3.googleusercontent.com/aida/ALJJyrBxafbG0deQTVntnkhKGumqZI6w7KeHuhXuNiH_HHIaPsAcXGATdkefYDqEp_h4Y0RNH_W2P0L8SPt630agkmRATmRxffn7Z70TaXnxp6vDnxGC9yyAT_EOOJPTP6PCJk2FtozR8HyTjPTpPmuEFGHqIWAvYXK09crkT0Y9YASYgVqPXL6dPC7CpiKp_pBZL7oo2KXVHqSw6F4IDtih5GqZOcJf7CLl21O305qH1Qs9gJQ6OmM4dg', badge: 'RECOMMENDED: FITONE ELITE PASS', progs: 'POWERLIFTING · OLYMPIC · 1-ON-1', desc: 'Maximal force development with competition-calibrated racks, velocity tracking, and technical barbell coaching.', wa: 'Strength' },
+        { img: 'https://lh3.googleusercontent.com/aida/ALJJyrBzEqIvO9nTmdnIXM3cq1x3RoQRxXixT6PaNLOQ9w3gLPgbEdvVueX4ZAzGeO7NL0HQQZNYkAcPrs-hiDjn9Kpe_ELmGimpB72QCRU2NSwAomlgn2zAcMEcFSz2QM9ARUXkKWEsdQoKvgfDrAY_IZESy4KEj25RWytzCcybhO_B0DPR2II4fWzSe4PVS36nd19Lyi0ewxzayLy-rU277g_roOr3VBFhie5wJvyGY39A71MfzRcvXDJhPaqeI8Dj', badge: 'RECOMMENDED: FITONE PRO PASS', progs: 'AEROBIC ENGINE · SLED · CARDIO', desc: 'Zone 2 aerobic base building combined with lactate-threshold intervals for relentless athletic stamina.', wa: 'Endurance' },
+        { img: 'https://lh3.googleusercontent.com/aida/ALJJyrDk4SW0wnJUDspfPRmEudfO-cipCTjO14CoHRF1agKYJEr2t0IJJbOhydmzAbzvroM6P5ea4D0jbWvIiA5YLqVKtRbuvqnLkoRYKeN45c81OEFy1e0Gv9wtaqkdkD9ZOik8cRY4LmtzLuUjmSausMT3stLytAexXVtFW2KEVyuoDcrSfjOJYEdwa19iWvQToQCI35pLauww9I9hg56XCe2-33Tw6Ytj-59gXPyPXL76f4_WUJbz0JZkow', badge: 'RECOMMENDED: FITONE ELITE PASS', progs: '120-DAY RECOMP · NUTRITION · PT', desc: 'Complete 120-day body recomposition combining personal training, macro architecture, and weekly accountability.', wa: 'Body%20Transformation' },
+        { img: 'https://lh3.googleusercontent.com/aida/ALJJyrACG7INvVEqz5XljFWSOhrHZDfF-Y0yvPMxIl-hQJG0xoQ_TnQ778SN13hfqHQ0YCAyF4i3okAhtFJKlDJc89vJSHooTAXp95kRnivEie7jjxGmSu04hZ-c_2coVYiXChNXZM2MbD7lw8kTzYMp-pQKG7LwzEmOosvSK45ZNJJmkoUcInJdgEI4e2FAoAcyHtg446eEFWNO-W41aFKDhSuSyb7GySwBBlCwu30c-27fHtWW6lYu7UNABRY', badge: 'RECOMMENDED: FITONE CORE PASS', progs: 'FUNCTIONAL · MOBILITY · FLOOR', desc: 'Balanced strength, joint longevity, and daily energy built for consistency around a demanding schedule.', wa: 'General%20Fitness' }
+      ];
+      const goalBtns = document.querySelectorAll('.goal-item');
+      goalBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.dataset.goal);
+          const g = goals[idx];
+          goalBtns.forEach((b, i) => {
+            const title = b.querySelector('span:first-child');
+            const arrow = b.querySelector('span:last-child');
+            if (i === idx) {
+              title.classList.remove('text-titanium-silver');
+              title.classList.add('text-electric-volt');
+              arrow.textContent = 'ACTIVE →';
+              arrow.classList.remove('opacity-0', 'text-titanium-silver');
+              arrow.classList.add('text-electric-volt');
+            } else {
+              title.classList.add('text-titanium-silver');
+              title.classList.remove('text-electric-volt');
+              arrow.textContent = 'SELECT →';
+              arrow.classList.add('opacity-0', 'text-titanium-silver');
+              arrow.classList.remove('text-electric-volt');
+            }
+          });
+          document.getElementById('goal-image').src = g.img;
+          document.getElementById('goal-badge').textContent = g.badge;
+          document.getElementById('goal-programs').textContent = g.progs;
+          document.getElementById('goal-desc').textContent = g.desc;
+          document.getElementById('goal-wa-link').href = `https://wa.me/919876543210?text=Hello%20FitOne%20Team!%20I%20am%20training%20for%20${g.wa}.`;
+        });
+      });
+
+      // 4. Signature 10 Training Programs (Horizontal Track + Detail Panel)
+      const programs = [
+        { num: '01', title: 'STRENGTH TRAINING', diff: 'ALL LEVELS', dur: '60 MIN', fmt: 'BARBELL BLOCK', img: 'https://lh3.googleusercontent.com/aida/ALJJyrD-g7FuQOdd65f3HeqGHueQPmSsuFYWXmznQpUs3Mr9y4htXc3hD1ckRuHDCNNYek0Ca7t-6FbXNzmndwGPre4CjcEZFoO1Tug1aP33W9REHbgDM8y8vwvoC9q1_5AhXSqCHUN8Q-GTWDWyQqH5rX7cNZ1lgeCHrzP_r4Wc6KdelQO_0CfWaRwyxzC3at8ZGdgM8bvwNq2uHk8xEw_EdK7hyXjmhxX5flsUVYfIA7oa7jhgmsZY2rsbYw8', desc: 'Master the squat, bench, deadlift, and overhead press with progressive overload programming.' },
+        { num: '02', title: 'PERSONAL TRAINING', diff: 'BESPOKE', dur: '60 MIN', fmt: '1-ON-1 COACH', img: 'https://lh3.googleusercontent.com/aida/ALJJyrC36_KZHm0Vz6HDGMRarVEUPtc-fWHv1GAyOfWfMwmc5Uavd8Pb0MyK6p9Snq9GGX8cPG8tjRLwRCRlw8ZoKye2anUJk7GbR2L1EPwFCAzKHjEfzmkTKj6DotmKgFRStVCMOb-rn7gqxbAJp1pTr5ClUHQX3o9PU71rQ55-31R3-stkt9lBWx5ehde_nx1-ClNACzvOF_oeuDw5u9mU6PmbPtg2uISSA7FqyIpdI4d8xZq2fqXC25Gv', desc: 'Dedicated coach-led sessions tailored to your biomechanics, schedule, and performance goals.' },
+        { num: '03', title: 'FUNCTIONAL FITNESS', diff: 'INTERMEDIATE', dur: '50 MIN', fmt: 'TURF & RIG', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBzEqIvO9nTmdnIXM3cq1x3RoQRxXixT6PaNLOQ9w3gLPgbEdvVueX4ZAzGeO7NL0HQQZNYkAcPrs-hiDjn9Kpe_ELmGimpB72QCRU2NSwAomlgn2zAcMEcFSz2QM9ARUXkKWEsdQoKvgfDrAY_IZESy4KEj25RWytzCcybhO_B0DPR2II4fWzSe4PVS36nd19Lyi0ewxzayLy-rU277g_roOr3VBFhie5wJvyGY39A71MfzRcvXDJhPaqeI8Dj', desc: 'Multi-planar movement patterns, sled drives, kettlebell complexes, and athletic core stability.' },
+        { num: '04', title: 'WEIGHT MANAGEMENT', diff: 'BEGINNER FRIENDLY', dur: '45 MIN', fmt: 'METABOLIC', img: 'https://lh3.googleusercontent.com/aida/ALJJyrA6xyPaWGw95ELaoI5egl9YXMXfs9O60jQoSVoKFrHHN2eqkPzSU2w4GIrpI8NppiZ9Rc62D_dhY_ynqP0uWNuFBvJitEhMZ3InzdXuOzhFvlQkAg8ZLHq3Iaody7l5WucihREqnf2EgOhamg4gDaewqUTBzs0B6tUft9pu5CgzLaAof924iNVc0wCclF9mYk1cM8-kBPVZR9swDnis_oDNSRx_HWB5HAqki-zk660ZBO6oEubHdw', desc: 'Sustainable fat loss combining resistance training, NEAT targets, and practical nutrition habits.' },
+        { num: '05', title: 'BODYBUILDING', diff: 'INTERMEDIATE', dur: '75 MIN', fmt: 'HYPERTROPHY', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAOBunYMk4rtpYda4oOqDZ1KItj430L4AVEmdXRsKQUcm3Hj0fpUF9z4_qIsO4Xb1c2p8ysS0merf_77M1bjVK78CDsB-WXux5xYYIn7ij3M4-r4sJEA2dMHMjeMU_YgwR90OKKWAjzes6I3WRkEBjCIOJOi8flJKTcVC_yfkykkuIAeAB75BdkbGu6EqrdmeiuvmzA-7tkfz4jKmO2azznSKAbVElQbGlWL2OLtlDVtPg9DDES', desc: 'Targeted muscular symmetry, controlled eccentrics, and high-volume isolation blocks.' },
+        { num: '06', title: 'CARDIO & ENDURANCE', diff: 'ALL LEVELS', dur: '45 MIN', fmt: 'ENGINE LAB', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBzEqIvO9nTmdnIXM3cq1x3RoQRxXixT6PaNLOQ9w3gLPgbEdvVueX4ZAzGeO7NL0HQQZNYkAcPrs-hiDjn9Kpe_ELmGimpB72QCRU2NSwAomlgn2zAcMEcFSz2QM9ARUXkKWEsdQoKvgfDrAY_IZESy4KEj25RWytzCcybhO_B0DPR2II4fWzSe4PVS36nd19Lyi0ewxzayLy-rU277g_roOr3VBFhie5wJvyGY39A71MfzRcvXDJhPaqeI8Dj', desc: 'Heart-rate zoned intervals on curved treadmills, SkiErgs, and Concept2 rowers.' },
+        { num: '07', title: 'HIIT TRAINING', diff: 'HIGH INTENSITY', dur: '40 MIN', fmt: 'GROUP SPRINT', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBxafbG0deQTVntnkhKGumqZI6w7KeHuhXuNiH_HHIaPsAcXGATdkefYDqEp_h4Y0RNH_W2P0L8SPt630agkmRATmRxffn7Z70TaXnxp6vDnxGC9yyAT_EOOJPTP6PCJk2FtozR8HyTjPTpPmuEFGHqIWAvYXK09crkT0Y9YASYgVqPXL6dPC7CpiKp_pBZL7oo2KXVHqSw6F4IDtih5GqZOcJf7CLl21O305qH1Qs9gJQ6OmM4dg', desc: 'Relentless 40-minute metabolic intervals engineered to elevate VO2 max and work capacity.' },
+        { num: '08', title: "WOMEN'S FITNESS", diff: 'ALL LEVELS', dur: '55 MIN', fmt: 'STRENGTH & TONE', img: 'https://lh3.googleusercontent.com/aida/ALJJyrD1RIcd4674y2RbIFV2J8_ng-vxtsdQV1Fe8zYAwUuJ7miFoCFy4MClk1zxGv2i16mV3PAGU35gGSLDhCkiVJBUlQIOrGGCDIWKpR-y5D9ldlNEcLUMKSTxfkeZMslgfr6PuPXuzHvW1xVfK-_r598vyZAtg2VFjZGBd1MoweW9dM95ANRj5NNiLhv4nYCA4sqIhcMflwBR2SFHbGMxmUjs73r9w0S38pv3f_mSZLK-L190', desc: 'Empowering barbell & glute-focused strength blocks in a supportive coach-guided environment.' },
+        { num: '09', title: 'YOGA & MOBILITY', diff: 'RECOVERY', dur: '50 MIN', fmt: 'JOINT FLOW', img: 'https://lh3.googleusercontent.com/aida/ALJJyrACG7INvVEqz5XljFWSOhrHZDfF-Y0yvPMxIl-hQJG0xoQ_TnQ778SN13hfqHQ0YCAyF4i3okAhtFJKlDJc89vJSHooTAXp95kRnivEie7jjxGmSu04hZ-c_2coVYiXChNXZM2MbD7lw8kTzYMp-pQKG7LwzEmOosvSK45ZNJJmkoUcInJdgEI4e2FAoAcyHtg446eEFWNO-W41aFKDhSuSyb7GySwBBlCwu30c-27fHtWW6lYu7UNABRY', desc: 'End-range joint strength, thoracic mobility, and nervous system down-regulation.' },
+        { num: '10', title: 'ATHLETIC CONDITIONING', diff: 'ADVANCED', dur: '65 MIN', fmt: 'PRO PREP', img: 'https://lh3.googleusercontent.com/aida/ALJJyrD-g7FuQOdd65f3HeqGHueQPmSsuFYWXmznQpUs3Mr9y4htXc3hD1ckRuHDCNNYek0Ca7t-6FbXNzmndwGPre4CjcEZFoO1Tug1aP33W9REHbgDM8y8vwvoC9q1_5AhXSqCHUN8Q-GTWDWyQqH5rX7cNZ1lgeCHrzP_r4Wc6KdelQO_0CfWaRwyxzC3at8ZGdgM8bvwNq2uHk8xEw_EdK7hyXjmhxX5flsUVYfIA7oa7jhgmsZY2rsbYw8', desc: 'Explosive power, plyometrics, and rotational velocity for competitive athletes.' }
+      ];
+      const track = document.getElementById('programs-track');
+      programs.forEach((p, idx) => {
+        const card = document.createElement('article');
+        card.className = 'shrink-0 w-[440px] h-[560px] relative border border-outline overflow-hidden group cursor-pointer bg-obsidian-black';
+        card.innerHTML = `
+          <img src="${p.img}" alt="${p.title}" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-surface-enter">
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian-black via-obsidian-black/30 to-obsidian-black/70"></div>
+          <div class="absolute top-gutter-lg left-gutter-lg right-gutter-lg flex items-center justify-between">
+            <span class="font-display text-headline-lg text-electric-volt bg-obsidian-black/85 px-gutter-sm py-gutter-xs tabular-nums leading-none">${p.num}</span>
+            <span class="font-label text-label-sm uppercase bg-obsidian-black/85 px-gutter-sm py-gutter-xs text-ice-white">${p.diff}</span>
+          </div>
+          <div class="absolute bottom-gutter-lg left-gutter-lg right-gutter-lg flex items-end justify-between">
+            <div>
+              <h3 class="font-display text-headline-md uppercase text-ice-white">${p.title}</h3>
+              <span class="font-label text-label-sm uppercase text-electric-volt">EXPLORE PROGRAM ↗</span>
+            </div>
+          </div>
+        `;
+        card.addEventListener('click', () => {
+          document.getElementById('program-detail').hidden = false;
+          document.getElementById('prog-detail-num').textContent = `PROGRAM ${p.num} / 10`;
+          document.getElementById('prog-detail-title').textContent = p.title;
+          document.getElementById('prog-detail-desc').textContent = p.desc;
+          document.getElementById('prog-detail-duration').textContent = p.dur;
+          document.getElementById('prog-detail-level').textContent = p.diff;
+          document.getElementById('prog-detail-format').textContent = p.fmt;
+          document.getElementById('prog-detail-wa').href = `https://wa.me/919876543210?text=Hello%20FitOne%20Team!%20I%20want%20to%20book%20a%20trial%20for%20${encodeURIComponent(p.title)}.`;
+        });
+        track.appendChild(card);
+      });
+      document.getElementById('prog-prev').addEventListener('click', () => track.scrollBy({ left: -460, behavior: 'smooth' }));
+      document.getElementById('prog-next').addEventListener('click', () => track.scrollBy({ left: 460, behavior: 'smooth' }));
+      document.getElementById('close-prog-detail').addEventListener('click', () => {
+        document.getElementById('program-detail').hidden = true;
+      });
+
+      // 5. Gym Exploration Hotspots (01 - 07)
+      const zones = [
+        { title: 'STRENGTH ZONE', desc: 'Competition-calibrated power racks, custom matte-black plate-loaded machines, and Olympic lifting platforms.' },
+        { title: 'CARDIO ARENA', desc: 'Curved non-motorised sprint treadmills, Concept2 RowErgs, SkiErgs, and Assault AirBikes.' },
+        { title: 'FREE WEIGHTS', desc: 'Precision-knurled dumbbells up to 60 kg, calibrated steel plates, and dedicated bench stations.' },
+        { title: 'FUNCTIONAL TRAINING', desc: '30-metre sprint turf track, competition sleds, battle ropes, and modular rig architecture.' },
+        { title: 'PERSONAL TRAINING', desc: 'Private coaching bays equipped with force-plate diagnostics and video form-analysis mirrors.' },
+        { title: 'RECOVERY AREA', desc: 'Compression therapy boots, percussion recovery tools, and guided mobility stretching turf.' },
+        { title: 'CHANGING FACILITIES', desc: 'Architectural matte-black locker suites, rainfall showers, and chilled hydration stations.' }
+      ];
+      const hsBtns = document.querySelectorAll('.hotspot-btn');
+      hsBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const i = Number(btn.dataset.zone);
+          hsBtns.forEach((b, idx) => {
+            if (idx === i) {
+              b.className = 'hotspot-btn absolute -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-electric-volt text-on-electric-volt font-label text-label-sm font-bold flex items-center justify-center border border-ice-white/60 shadow-lg hover:scale-110 transition-transform';
+            } else {
+              b.className = 'hotspot-btn absolute -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full glass-panel-dark text-ice-white font-label text-label-sm font-bold flex items-center justify-center hover:border-electric-volt transition-colors';
+            }
+          });
+          document.getElementById('zone-code').textContent = `ZONE 0${i + 1} / 07`;
+          document.getElementById('zone-title').textContent = zones[i].title;
+          document.getElementById('zone-desc').textContent = zones[i].desc;
+        });
+      });
+
+      // 6. Trainer Profile Modal
+      const trainers = [
+        { name: 'VIKRAM RAO', role: 'HEAD STRENGTH COACH · 11 YRS EXP', bio: 'Former national powerlifting medalist specialising in barbell biomechanics, raw strength peaking, and injury-resilient programming. Languages: English, Hindi, Kannada.', c1: 'NSCA Certified Strength & Conditioning Specialist (CSCS)', c2: 'EXOS Performance Specialist (XPS)' },
+        { name: 'ANANYA NAIR', role: 'ATHLETIC CONDITIONING · 08 YRS EXP', bio: 'Endurance and HIIT architect focused on lactate threshold, metabolic conditioning, and race-day engine prep. Languages: English, Malayalam, Hindi.', c1: 'ACE Certified Personal Trainer & Conditioning Coach', c2: 'Precision Nutrition Level 1 Coach' },
+        { name: 'KABIR MENON', role: 'OLYMPIC LIFTING & MOBILITY · 09 YRS EXP', bio: 'Combines Olympic snatch/clean-and-jerk technique with joint-end-range mobility for explosive athleticism. Languages: English, Hindi, Tamil.', c1: 'NIS Certified Weightlifting Coach', c2: 'Functional Range Conditioning (FRCms)' },
+        { name: 'RHEA KAPOOR', role: 'BODY TRANSFORMATION · 07 YRS EXP', bio: 'Evidence-based body recomposition specialist helping busy professionals build lean muscle sustainably. Languages: English, Hindi.', c1: 'ISSA Master Trainer & Transformation Specialist', c2: 'PN1 Sports Nutrition Certified' }
+      ];
+      const modal = document.getElementById('trainer-modal');
+      document.querySelectorAll('.trainer-card').forEach((card) => {
+        card.addEventListener('click', () => {
+          const t = trainers[Number(card.dataset.trainer)];
+          document.getElementById('tm-role').textContent = t.role;
+          document.getElementById('tm-name').textContent = t.name;
+          document.getElementById('tm-bio').textContent = t.bio;
+          document.getElementById('tm-cert1').textContent = t.c1;
+          document.getElementById('tm-cert2').textContent = t.c2;
+          document.getElementById('tm-cta-text').textContent = `TRAIN WITH ${t.name.split(' ')[0]} ↗`;
+          document.getElementById('tm-wa').href = `https://wa.me/919876543210?text=Hello%20FitOne%20Team!%20I%20would%20like%20to%20train%20with%20${encodeURIComponent(t.name)}.`;
+          modal.hidden = false;
+        });
+      });
+      document.getElementById('tm-close').addEventListener('click', () => { modal.hidden = true; });
+
+      // 7. Membership Configurator
+      let selectedPlan = 'PRO';
+      let selectedDur = 1;
+      const basePrices = { CORE: 1499, PRO: 2499, ELITE: 4999 };
+      const discounts = { 1: 1, 3: 0.92, 6: 0.85, 12: 0.80 };
+
+      function updateMembership() {
+        const mult = discounts[selectedDur];
+        const pCore = Math.round(basePrices.CORE * mult);
+        const pPro = Math.round(basePrices.PRO * mult);
+        const pElite = Math.round(basePrices.ELITE * mult);
+        document.getElementById('price-core').textContent = `₹${pCore.toLocaleString('en-IN')}`;
+        document.getElementById('price-pro').textContent = `₹${pPro.toLocaleString('en-IN')}`;
+        document.getElementById('price-elite').textContent = `₹${pElite.toLocaleString('en-IN')}`;
+        const durText = selectedDur === 1 ? '01 MONTH PASS' : `${String(selectedDur).padStart(2, '0')} MONTHS PASS`;
+        document.getElementById('dur-label-core').textContent = durText;
+        document.getElementById('dur-label-pro').textContent = durText;
+        document.getElementById('dur-label-elite').textContent = durText;
+        const activeMonthly = Math.round(basePrices[selectedPlan] * mult);
+        document.getElementById('summary-headline').textContent = `FITONE ${selectedPlan} · ${durText.replace(' PASS', '')} — ₹${activeMonthly.toLocaleString('en-IN')} / MO`;
+        const savePct = Math.round((1 - mult) * 100);
+        document.getElementById('summary-savings').textContent = savePct > 0
+          ? `You save ${savePct}% on the ${selectedDur}-month commitment.`
+          : 'Switch to 06 or 12 months to unlock up to 20% commitment savings.';
+        document.getElementById('membership-wa-cta').href = `https://wa.me/919876543210?text=${encodeURIComponent(`Hello FitOne Team! I would like the FITONE ${selectedPlan} (${selectedDur} Month) membership at ₹${activeMonthly}/mo.`)}`;
+      }
+      document.querySelectorAll('.dur-tab').forEach((tab) => {
+        tab.addEventListener('click', () => {
+          selectedDur = Number(tab.dataset.duration);
+          document.querySelectorAll('.dur-tab').forEach((t) => {
+            t.classList.remove('bg-electric-volt', 'text-on-electric-volt');
+            t.classList.add('text-titanium-silver');
+            t.setAttribute('aria-selected', 'false');
+          });
+          tab.classList.add('bg-electric-volt', 'text-on-electric-volt');
+          tab.classList.remove('text-titanium-silver');
+          tab.setAttribute('aria-selected', 'true');
+          updateMembership();
+        });
+      });
+      document.querySelectorAll('.plan-pass').forEach((pass) => {
+        pass.addEventListener('click', () => {
+          selectedPlan = pass.dataset.plan;
+          updateMembership();
+        });
+      });
+
+      // 8. Before/After Draggable Divider + Story Switcher
+      const compBox = document.getElementById('compare-container');
+      const beforeClip = document.getElementById('before-clip');
+      const divider = document.getElementById('compare-divider');
+      let dragging = false;
+      function setCompare(clientX) {
+        const rect = compBox.getBoundingClientRect();
+        let pct = ((clientX - rect.left) / rect.width) * 100;
+        pct = Math.max(10, Math.min(90, pct));
+        beforeClip.style.width = `${pct}%`;
+        divider.style.left = `${pct}%`;
+      }
+      compBox.addEventListener('mousedown', (e) => { dragging = true; setCompare(e.clientX); });
+      window.addEventListener('mousemove', (e) => { if (dragging) setCompare(e.clientX); });
+      window.addEventListener('mouseup', () => { dragging = false; });
+
+      const stories = [
+        { name: 'ARJUN VERMA · 120 DAYS', days: 'DAY 120', prog: 'Strength & Recomp', coach: 'Vikram Rao', quote: '"Walking into FitOne at 5:30 AM felt intimidating for the first week. By week twelve, structured strength blocks and Vikram\'s coaching completely rewired my discipline."' },
+        { name: 'MEERA SHETTY · 90 DAYS', days: 'DAY 090', prog: 'Fat Loss & Conditioning', coach: 'Ananya Nair', quote: '"Zero crash diets. Just four coached sessions a week, daily step targets, and measurable energy I hadn\'t felt in years."' }
+      ];
+      let storyIdx = 0;
+      function renderStory() {
+        const s = stories[storyIdx];
+        document.getElementById('trans-name').textContent = s.name;
+        document.getElementById('trans-days').textContent = s.days;
+        document.getElementById('trans-prog').textContent = s.prog;
+        document.getElementById('trans-coach').textContent = s.coach;
+        document.getElementById('trans-quote').textContent = s.quote;
+      }
+      document.getElementById('trans-next').addEventListener('click', () => { storyIdx = (storyIdx + 1) % stories.length; renderStory(); });
+      document.getElementById('trans-prev').addEventListener('click', () => { storyIdx = (storyIdx - 1 + stories.length) % stories.length; renderStory(); });
+
+      // 9. FITONE Lab Calculators
+      let activeLab = 'bmi';
+      function computeLab() {
+        const w = Number(document.getElementById('lab-weight').value);
+        const h = Number(document.getElementById('lab-height').value);
+        const d = Number(document.getElementById('lab-days').value);
+        const l = Number(document.getElementById('lab-lift').value);
+        document.getElementById('lab-weight-val').textContent = `${w} KG`;
+        document.getElementById('lab-height-val').textContent = `${h} CM`;
+        document.getElementById('lab-days-val').textContent = `${d} DAYS`;
+        document.getElementById('lab-lift-val').textContent = `${l} KG × 5`;
+
+        const outLabel = document.getElementById('lab-output-label');
+        const outVal = document.getElementById('lab-output-value');
+        if (activeLab === 'bmi') {
+          outLabel.textContent = 'ESTIMATED ADULT BMI';
+          outVal.textContent = (w / ((h / 100) ** 2)).toFixed(1);
+        } else if (activeLab === 'calories') {
+          outLabel.textContent = 'ESTIMATED DAILY TDEE';
+          const bmr = 10 * w + 6.25 * h - 140;
+          const mult = 1.2 + d * 0.08;
+          outVal.textContent = `${Math.round(bmr * mult)} KCAL`;
+        } else if (activeLab === 'protein') {
+          outLabel.textContent = 'DAILY PROTEIN TARGET';
+          outVal.textContent = `${Math.round(w * 1.8)} G`;
+        } else if (activeLab === 'hydration') {
+          outLabel.textContent = 'DAILY HYDRATION TARGET';
+          outVal.textContent = `${(w * 0.04).toFixed(1)} L`;
+        } else if (activeLab === 'onerm') {
+          outLabel.textContent = 'ESTIMATED 1-REP MAX (EPLEY)';
+          outVal.textContent = `${Math.round(l * (1 + 5 / 30))} KG`;
+        }
+      }
+      ['lab-weight', 'lab-height', 'lab-days', 'lab-lift'].forEach((id) => {
+        document.getElementById(id).addEventListener('input', computeLab);
+      });
+      document.querySelectorAll('.lab-tab').forEach((tab) => {
+        tab.addEventListener('click', () => {
+          activeLab = tab.dataset.lab;
+          document.querySelectorAll('.lab-tab').forEach((t) => {
+            t.classList.remove('bg-electric-volt', 'text-on-electric-volt');
+            t.classList.add('border', 'border-outline', 'text-titanium-silver');
+          });
+          tab.classList.add('bg-electric-volt', 'text-on-electric-volt');
+          tab.classList.remove('border', 'border-outline', 'text-titanium-silver');
+          computeLab();
+        });
+      });
+
+      // 10. WhatsApp 3-Step Enquiry Preview & Link
+      function updateWA() {
+        const goal = document.getElementById('wa-goal').value;
+        const plan = document.getElementById('wa-plan').value;
+        const name = document.getElementById('wa-name').value || 'Visitor';
+        const time = document.getElementById('wa-time').value;
+        const msg = `Hello FitOne Team!\nI would like to know more about joining FitOne.\nName: ${name}\nFitness Goal: ${goal}\nMembership: ${plan}\nPreferred Time: ${time}\nPlease share the membership details and trial availability.`;
+        document.getElementById('wa-preview').textContent = msg;
+        document.getElementById('wa-submit-link').href = `https://wa.me/919876543210?text=${encodeURIComponent(msg)}`;
+      }
+      ['wa-goal', 'wa-plan', 'wa-name', 'wa-time'].forEach((id) => {
+        document.getElementById(id).addEventListener('input', updateWA);
+      });
+      updateWA();
+    })();
+  </script>
+
+
+</body></html>

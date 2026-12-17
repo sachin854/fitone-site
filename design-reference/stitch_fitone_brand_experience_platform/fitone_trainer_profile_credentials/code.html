@@ -1,0 +1,319 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FITONE — Trainer Profile &amp; Credentials</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian-black': '#060707',
+        'on-obsidian-black': '#F5F5F2',
+        'carbon-black': '#0C0E0F',
+        'on-carbon-black': '#F5F5F2',
+        'graphite-grey': '#171A1C',
+        'on-graphite-grey': '#F5F5F2',
+        'industrial-grey': '#292D30',
+        'on-industrial-grey': '#F5F5F2',
+        'titanium-silver': '#A4A8AB',
+        'on-titanium-silver': '#060707',
+        'ice-white': '#F5F5F2',
+        'on-ice-white': '#060707',
+        'electric-volt': '#00E5A3',
+        'on-electric-volt': '#060707',
+        'primary': '#00E5A3',
+        'on-primary': '#060707',
+        'secondary': '#F5F5F2',
+        'on-secondary': '#060707',
+        'surface': '#060707',
+        'on-surface': '#F5F5F2',
+        'on-surface-variant': '#A4A8AB',
+        'surface-container-low': '#0C0E0F',
+        'surface-container': '#171A1C',
+        'surface-container-high': '#292D30',
+        'outline': '#292D30',
+        'outline-variant': '#A4A8AB',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '96px',
+        'page-margin': '64px',
+      },
+      fontFamily: {
+        'display': ['"Anton"', 'sans-serif'],
+        'headline': ['"Anton"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['160px', { lineHeight: '144px', letterSpacing: '-3px', fontWeight: '400' }],
+        'display-hero-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-xl': ['112px', { lineHeight: '104px', letterSpacing: '-2px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg': ['80px', { lineHeight: '78px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['56px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['36px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md-mobile': ['22px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['24px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '400' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '320ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .cut-12 { clip-path: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%); }
+    /* Realistic Liquid Glassmorphism Material System */
+    .glass-ambient {
+      background-image:
+        radial-gradient(circle at 20% 20%, rgba(0, 229, 163, 0.24) 0%, transparent 48%),
+        radial-gradient(circle at 80% 75%, rgba(245, 245, 242, 0.14) 0%, transparent 48%);
+    }
+    .glass-panel {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.13) 0%, rgba(255, 255, 255, 0.04) 48%, rgba(255, 255, 255, 0.08) 100%);
+      backdrop-filter: blur(22px) saturate(190%) brightness(1.08);
+      -webkit-backdrop-filter: blur(22px) saturate(190%) brightness(1.08);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      border-top-color: rgba(255, 255, 255, 0.45);
+      box-shadow: 0 24px 52px rgba(0, 0, 0, 0.62), inset 0 1.5px 1px rgba(255, 255, 255, 0.45), inset 0 -2px 6px rgba(0, 229, 163, 0.10);
+    }
+    .glass-panel-volt {
+      background: linear-gradient(135deg, rgba(0, 229, 163, 0.18) 0%, rgba(16, 19, 21, 0.66) 52%, rgba(0, 229, 163, 0.10) 100%);
+      backdrop-filter: blur(26px) saturate(195%) brightness(1.06);
+      -webkit-backdrop-filter: blur(26px) saturate(195%) brightness(1.06);
+      border: 1px solid rgba(0, 229, 163, 0.55);
+      border-top-color: rgba(142, 255, 214, 0.75);
+      box-shadow: 0 24px 52px rgba(0, 0, 0, 0.64), inset 0 1.5px 1px rgba(142, 255, 214, 0.55), inset 0 -2px 8px rgba(0, 229, 163, 0.20);
+    }
+    .liquid-capsule {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(12, 14, 15, 0.65) 100%);
+      backdrop-filter: blur(28px) saturate(190%) brightness(1.08);
+      -webkit-backdrop-filter: blur(28px) saturate(190%) brightness(1.08);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-top-color: rgba(255, 255, 255, 0.48);
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.65), inset 0 1.5px 1px rgba(255, 255, 255, 0.45);
+    }
+    .liquid-btn-volt {
+      background: linear-gradient(135deg, rgba(67, 255, 187, 0.96) 0%, rgba(0, 229, 163, 0.86) 55%, rgba(0, 179, 126, 0.92) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      box-shadow: 0 14px 36px rgba(0, 229, 163, 0.28), inset 0 2px 1px rgba(255, 255, 255, 0.70), inset 0 -2px 5px rgba(0, 0, 0, 0.24);
+    }
+    .liquid-btn-clear {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.04) 100%);
+      backdrop-filter: blur(20px) saturate(180%) brightness(1.1);
+      -webkit-backdrop-filter: blur(20px) saturate(180%) brightness(1.1);
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      border-top-color: rgba(255, 255, 255, 0.58);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45), inset 0 1.5px 1px rgba(255, 255, 255, 0.50);
+    }
+  </style>
+</head>
+<body class="bg-obsidian-black text-ice-white font-body antialiased overflow-x-hidden">
+
+  <!-- Floating Liquid Glass Capsule Header -->
+  <header class="fixed top-5 left-1/2 -translate-x-1/2 w-[calc(100%-48px)] max-w-[1320px] z-40 rounded-full liquid-capsule">
+    <div class="px-8 h-16 flex items-center justify-between">
+      <a href="../fitone-homepage/FitOneHomepage.html" class="font-label text-label-md uppercase text-ice-white hover:text-electric-volt">← BACK TO FITONE</a>
+      <span class="font-label text-label-sm uppercase text-electric-volt">COACH PROFILE &amp; CREDENTIALS</span>
+      <a id="tp-top-wa" href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="liquid-btn-volt rounded-full text-on-electric-volt px-gutter-lg py-gutter-sm font-label text-label-md uppercase">TRAIN WITH VIKRAM ↗</a>
+    </div>
+  </header>
+
+  <main class="pt-28">
+    <!-- Coach Switcher Bar -->
+    <section class="bg-carbon-black border-b border-ice-white/10 py-gutter-md">
+      <div class="max-w-[1440px] mx-auto px-page-margin flex flex-wrap gap-gutter-sm" id="tp-switcher"></div>
+    </section>
+
+    <!-- Trainer Hero Profile -->
+    <section class="py-section max-w-[1440px] mx-auto px-page-margin grid grid-cols-12 gap-gutter-xl items-center glass-ambient">
+      <div class="col-span-12 lg:col-span-5 relative glass-panel rounded-3xl overflow-hidden">
+        <img id="tp-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBUoVRfz7CouJwlJH5QCbHfURFLXWfuARrnx3Gf9uLo25pngOebT4sP6tIF2K5NVT72p_lBeVYUAkfDlPXWihPdlz-_NK-t5Iz_0LJbK3vx6MUf1_5ZzuxIaJfi55xwU2xp9Y88GqdM7dRSaEp6W6jEdGlWkLLaTOvDPqslfPC_smaRs57hdtxY0GquLxBpAbIRlY8PaJlbUgkZBq3yNPRNLd1G89vbmsgFJseGZHt5zMoi" alt="Coach portrait" class="w-full h-[580px] object-cover">
+        <div class="absolute bottom-gutter-md left-gutter-md right-gutter-md glass-panel-volt rounded-2xl p-gutter-md flex items-center justify-between">
+          <span class="font-label text-label-sm uppercase text-electric-volt">EXPERIENCE</span>
+          <span id="tp-exp" class="font-title text-title-lg text-ice-white">11 YEARS</span>
+        </div>
+      </div>
+
+      <div class="col-span-12 lg:col-span-7 flex flex-col gap-gutter-lg">
+        <span id="tp-role" class="font-label text-label-md uppercase text-electric-volt">HEAD STRENGTH COACH</span>
+        <h1 id="tp-name" class="font-display text-display-xl uppercase text-ice-white leading-none">VIKRAM RAO</h1>
+        <p id="tp-phil" class="font-body text-body-lg text-ice-white text-pretty">
+          &#34;Strength is a skill. When you respect technique and progressive loading, confidence follows automatically.&#34;
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <div class="glass-panel rounded-2xl p-gutter-lg">
+            <span class="font-label text-label-sm uppercase text-electric-volt block mb-1">SPECIALISATION</span>
+            <p id="tp-spec" class="font-body text-body-md text-ice-white">Barbell Biomechanics, Powerlifting, Athletic Peaking</p>
+          </div>
+          <div class="glass-panel rounded-2xl p-gutter-lg">
+            <span class="font-label text-label-sm uppercase text-electric-volt block mb-1">LANGUAGES SPOKEN</span>
+            <p id="tp-lang" class="font-body text-body-md text-ice-white">English, Hindi, Kannada</p>
+          </div>
+        </div>
+
+        <a id="tp-cta" href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center liquid-btn-volt rounded-full text-on-electric-volt px-gutter-xl py-gutter-md font-label text-label-lg uppercase hover:scale-105 transition-transform w-fit">
+          <span id="tp-cta-label">TRAIN WITH VIKRAM RAO ↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Certification Showcase -->
+    <section class="relative py-section bg-carbon-black border-t border-ice-white/10 overflow-hidden">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBcmD_udMs40itUCEoNldw9nAjFY_twOZEMqM6ZbWLWwibX62W6oYQAomSysxKQRYfncnO0DUV1roxRXXNb02Jap71OWVzBqbj-ijVwZe4J2OkXcZx6ou78cKfvtWop4cAnYqAlibSn5qpydi-Oew2VNQiyrqsJE8aBEZf0k6_l49tR1eDOTEf02IbKBCl8T-Bne52_YsEIu61SMikwRUMyvf5O290AmYHBJQXXlPm1HCyPWUBe6Q" alt class="absolute inset-0 w-full h-full object-cover opacity-20 grayscale pointer-events-none">
+      <div class="relative z-10 max-w-[1440px] mx-auto px-page-margin">
+        <div class="mb-gutter-xl">
+          <span class="font-label text-label-md uppercase text-electric-volt block mb-gutter-sm">CERTIFICATION SHOWCASE</span>
+          <h2 class="font-display text-display-lg uppercase text-ice-white leading-none">CREDENTIALS &amp; QUALIFICATIONS.</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+          <div class="glass-panel-volt rounded-3xl p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm uppercase text-electric-volt">CREDENTIAL 01</span>
+              <span class="font-label text-label-sm uppercase text-ice-white">ACTIVE</span>
+            </div>
+            <div>
+              <h3 id="cert1-title" class="font-display text-headline-md uppercase text-ice-white">Certified Strength &amp; Conditioning Specialist (CSCS)</h3>
+              <p id="cert1-org" class="font-body text-body-sm text-ice-white mt-1">National Strength &amp; Conditioning Association · Completed 2019</p>
+            </div>
+            <button type="button" data-cert="1" class="view-cert-btn w-fit liquid-btn-clear rounded-full text-electric-volt px-gutter-lg py-gutter-sm font-label text-label-sm uppercase hover:border-electric-volt transition-colors">
+              VIEW CREDENTIALS ↗
+            </button>
+          </div>
+
+          <div class="glass-panel rounded-3xl p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm uppercase text-electric-volt">CREDENTIAL 02</span>
+              <span class="font-label text-label-sm uppercase text-ice-white">ACTIVE</span>
+            </div>
+            <div>
+              <h3 id="cert2-title" class="font-display text-headline-md uppercase text-ice-white">EXOS Performance Specialist (XPS)</h3>
+              <p id="cert2-org" class="font-body text-body-sm text-ice-white mt-1">EXOS Institute · Completed 2021</p>
+            </div>
+            <button type="button" data-cert="2" class="view-cert-btn w-fit liquid-btn-clear rounded-full text-ice-white px-gutter-lg py-gutter-sm font-label text-label-sm uppercase hover:border-electric-volt hover:text-electric-volt transition-colors">
+              VIEW CREDENTIALS ↗
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Zoomable Certificate Preview Modal -->
+  <div id="cert-modal" hidden class="fixed inset-0 z-50 bg-obsidian-black/90 backdrop-blur-2xl flex items-center justify-center p-gutter-xl">
+    <div class="glass-panel-volt max-w-2xl w-full p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between border-b border-ice-white/15 pb-gutter-md">
+        <span class="font-label text-label-sm uppercase text-electric-volt">DOCUMENT PREVIEW</span>
+        <button id="close-cert-modal" type="button" class="font-label text-label-sm uppercase text-ice-white">CLOSE ✕</button>
+      </div>
+      <div class="bg-obsidian-black border border-ice-white/20 p-gutter-xl text-center flex flex-col gap-gutter-md">
+        <span class="font-label text-label-sm uppercase text-titanium-silver">FITONE VERIFIED RECORD</span>
+        <h3 id="cm-title" class="font-display text-headline-lg uppercase text-ice-white">CSCS</h3>
+        <p id="cm-org" class="font-body text-body-md text-electric-volt">NSCA</p>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="f34c8d5c58c1de04===../../images/trainer_1.jpg|||af16711d53525f4f===../../images/trainer_2.jpg|||dc49005f8f49a96c===../../images/trainer_3.jpg|||b516cbcb2c393502===../../images/trainer_4.jpg">
+    (function () {
+      const coaches = [
+        { name: 'VIKRAM RAO', role: 'HEAD STRENGTH COACH', exp: '11 YEARS', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBUoVRfz7CouJwlJH5QCbHfURFLXWfuARrnx3Gf9uLo25pngOebT4sP6tIF2K5NVT72p_lBeVYUAkfDlPXWihPdlz-_NK-t5Iz_0LJbK3vx6MUf1_5ZzuxIaJfi55xwU2xp9Y88GqdM7dRSaEp6W6jEdGlWkLLaTOvDPqslfPC_smaRs57hdtxY0GquLxBpAbIRlY8PaJlbUgkZBq3yNPRNLd1G89vbmsgFJseGZHt5zMoi', phil: '"Strength is a skill. When you respect technique and progressive loading, confidence follows automatically."', spec: 'Barbell Biomechanics, Powerlifting, Athletic Peaking', lang: 'English, Hindi, Kannada', c1t: 'Certified Strength & Conditioning Specialist (CSCS)', c1o: 'NSCA · Completed 2019 · Valid through 2027', c2t: 'EXOS Performance Specialist (XPS)', c2o: 'EXOS Institute · Completed 2021' },
+        { name: 'ANANYA NAIR', role: 'ATHLETIC CONDITIONING', exp: '08 YEARS', img: 'https://lh3.googleusercontent.com/aida/ALJJyrD1RIcd4674y2RbIFV2J8_ng-vxtsdQV1Fe8zYAwUuJ7miFoCFy4MClk1zxGv2i16mV3PAGU35gGSLDhCkiVJBUlQIOrGGCDIWKpR-y5D9ldlNEcLUMKSTxfkeZMslgfr6PuPXuzHvW1xVfK-_r598vyZAtg2VFjZGBd1MoweW9dM95ANRj5NNiLhv4nYCA4sqIhcMflwBR2SFHbGMxmUjs73r9w0S38pv3f_mSZLK-L190', phil: '"Endurance is built in the final twenty percent of every interval when discipline takes over."', spec: 'HIIT Architecture, Lactate Threshold, Hyrox Prep', lang: 'English, Malayalam, Hindi', c1t: 'ACE Certified Personal Trainer', c1o: 'American Council on Exercise · Completed 2018', c2t: 'Precision Nutrition Level 1', c2o: 'Precision Nutrition · Completed 2022' },
+        { name: 'KABIR MENON', role: 'OLYMPIC LIFTING & MOBILITY', exp: '09 YEARS', img: 'https://lh3.googleusercontent.com/aida/ALJJyrB76nu9tNdHvJOFNVRLw4Swg7pIVak_cMMTL1M2ee8T6b0bEmOCEyXmvk9wYt6XhDxQpmegIw6hOnd01xL0GmM3OJyc3PPoaP3YglMunV42rUNDFN-g5wHEmKGqBrvo6Jg64mqoty6trGf3KkBWk4zLqtstwTSY_JtybMud4wMWKw4bcHGbLnK8U7uSREu8TGXrWWLBGu43aGdwnVgCuXtMDY6tlAjFYSg8EhAZMFL3MwA0', phil: '"Mobility without strength is fragile. We build power through full joint range."', spec: 'Olympic Weightlifting, FRC Mobility, Explosive Power', lang: 'English, Hindi, Tamil', c1t: 'NIS Certified Weightlifting Coach', c1o: 'Netaji Subhas National Institute · Completed 2017', c2t: 'Functional Range Conditioning (FRCms)', c2o: 'Functional Anatomy Seminars · Completed 2021' },
+        { name: 'RHEA KAPOOR', role: 'BODY TRANSFORMATION', exp: '07 YEARS', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDklCJvBSXqN5ihiUVSBRKmFNtyHsoTQbncs_nOtd45XcgAfukLwbjzGtvUFQj0Pm2lpWFhhxSTkdUBAQq-DWTtpiSuWbPMQ0qzQBsPI9Ir5-li_F2AMsqdzPW5BDI8ggrabUgGpq5WBNJy5SunreEm4SHmfNpqJOH8i2zxK79pL0aGbXmM2n3SeueyTW4I8uHY58B77TkZx2Ok54OXW8u-R78imICWmx9fcu3zu-gaXnue', phil: '"Sustainable recomposition comes from consistent habits, not extreme restriction."', spec: 'Body Recomposition, Macro Periodisation, Strength', lang: 'English, Hindi', c1t: 'ISSA Master Trainer', c1o: 'International Sports Sciences Assoc. · Completed 2019', c2t: 'Sports Nutrition Specialist', c2o: 'PN1 Certified · Completed 2022' }
+      ];
+      const sw = document.getElementById('tp-switcher');
+      let current = coaches[0];
+      function loadCoach(idx) {
+        current = coaches[idx];
+        document.getElementById('tp-img').src = current.img;
+        document.getElementById('tp-role').textContent = current.role;
+        document.getElementById('tp-name').textContent = current.name;
+        document.getElementById('tp-exp').textContent = current.exp;
+        document.getElementById('tp-phil').textContent = current.phil;
+        document.getElementById('tp-spec').textContent = current.spec;
+        document.getElementById('tp-lang').textContent = current.lang;
+        document.getElementById('cert1-title').textContent = current.c1t;
+        document.getElementById('cert1-org').textContent = current.c1o;
+        document.getElementById('cert2-title').textContent = current.c2t;
+        document.getElementById('cert2-org').textContent = current.c2o;
+        document.getElementById('tp-cta-label').textContent = `TRAIN WITH ${current.name} ↗`;
+        const wa = `https://wa.me/919876543210?text=${encodeURIComponent(`Hello FitOne Team! I would like to train with ${current.name}.`)}`;
+        document.getElementById('tp-cta').href = wa;
+        document.getElementById('tp-top-wa').href = wa;
+        Array.from(sw.children).forEach((b, i) => {
+          b.className = i === idx
+            ? 'px-gutter-lg py-gutter-xs font-label text-label-sm uppercase bg-electric-volt text-on-electric-volt'
+            : 'px-gutter-lg py-gutter-xs font-label text-label-sm uppercase glass-panel text-titanium-silver hover:text-ice-white';
+        });
+      }
+      coaches.forEach((c, idx) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = c.name;
+        b.addEventListener('click', () => loadCoach(idx));
+        sw.appendChild(b);
+      });
+      loadCoach(0);
+
+      const modal = document.getElementById('cert-modal');
+      document.querySelectorAll('.view-cert-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const isFirst = btn.dataset.cert === '1';
+          document.getElementById('cm-title').textContent = isFirst ? current.c1t : current.c2t;
+          document.getElementById('cm-org').textContent = isFirst ? current.c1o : current.c2o;
+          modal.hidden = false;
+        });
+      });
+      document.getElementById('close-cert-modal').addEventListener('click', () => { modal.hidden = true; });
+    })();
+  </script>
+
+
+</body></html>

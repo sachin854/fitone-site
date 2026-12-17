@@ -1,0 +1,327 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FITONE — Results</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian-black': '#060707',
+        'on-obsidian-black': '#F5F5F2',
+        'carbon-black': '#0C0E0F',
+        'on-carbon-black': '#F5F5F2',
+        'graphite-grey': '#171A1C',
+        'on-graphite-grey': '#F5F5F2',
+        'industrial-grey': '#292D30',
+        'on-industrial-grey': '#F5F5F2',
+        'titanium-silver': '#A4A8AB',
+        'on-titanium-silver': '#060707',
+        'ice-white': '#F5F5F2',
+        'on-ice-white': '#060707',
+        'electric-volt': '#00E5A3',
+        'on-electric-volt': '#060707',
+        'primary': '#00E5A3',
+        'on-primary': '#060707',
+        'secondary': '#F5F5F2',
+        'on-secondary': '#060707',
+        'surface': '#060707',
+        'on-surface': '#F5F5F2',
+        'on-surface-variant': '#A4A8AB',
+        'surface-container-low': '#0C0E0F',
+        'surface-container': '#171A1C',
+        'surface-container-high': '#292D30',
+        'outline': '#292D30',
+        'outline-variant': '#A4A8AB',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '96px',
+        'page-margin': '64px',
+      },
+      fontFamily: {
+        'display': ['"Anton"', 'sans-serif'],
+        'headline': ['"Anton"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['160px', { lineHeight: '144px', letterSpacing: '-3px', fontWeight: '400' }],
+        'display-hero-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-xl': ['112px', { lineHeight: '104px', letterSpacing: '-2px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg': ['80px', { lineHeight: '78px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['56px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['36px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md-mobile': ['22px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['24px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '400' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '320ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .glass-ambient {
+      background-image:
+        radial-gradient(circle at 18% 22%, rgba(0, 229, 163, 0.24) 0%, transparent 45%),
+        radial-gradient(circle at 82% 72%, rgba(245, 245, 242, 0.14) 0%, transparent 42%);
+    }
+    .glass-panel {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.13) 0%, rgba(255, 255, 255, 0.04) 48%, rgba(255, 255, 255, 0.08) 100%);
+      backdrop-filter: blur(22px) saturate(190%) brightness(1.08);
+      -webkit-backdrop-filter: blur(22px) saturate(190%) brightness(1.08);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      border-top-color: rgba(255, 255, 255, 0.45);
+      box-shadow: 0 28px 64px -12px rgba(0, 0, 0, 0.65), inset 0 1.5px 1px rgba(255, 255, 255, 0.45);
+    }
+    .glass-panel-dark {
+      background: linear-gradient(135deg, rgba(16, 19, 21, 0.72) 0%, rgba(6, 7, 7, 0.58) 55%, rgba(23, 26, 28, 0.68) 100%);
+      backdrop-filter: blur(26px) saturate(175%) brightness(1.04);
+      -webkit-backdrop-filter: blur(26px) saturate(175%) brightness(1.04);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-top-color: rgba(255, 255, 255, 0.40);
+      box-shadow: 0 28px 64px -12px rgba(0, 0, 0, 0.72), inset 0 1.5px 1px rgba(255, 255, 255, 0.36);
+    }
+    .liquid-capsule {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(12, 14, 15, 0.62) 100%);
+      backdrop-filter: blur(28px) saturate(190%) brightness(1.08);
+      -webkit-backdrop-filter: blur(28px) saturate(190%) brightness(1.08);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-top-color: rgba(255, 255, 255, 0.48);
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.65), inset 0 1.5px 1px rgba(255, 255, 255, 0.45), inset 0 -1px 3px rgba(0, 229, 163, 0.16);
+    }
+    .liquid-btn-volt {
+      background: linear-gradient(135deg, rgba(67, 255, 187, 0.96) 0%, rgba(0, 229, 163, 0.88) 55%, rgba(0, 179, 126, 0.94) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      box-shadow: 0 14px 36px rgba(0, 229, 163, 0.28), inset 0 2px 1px rgba(255, 255, 255, 0.70), inset 0 -2px 5px rgba(0, 0, 0, 0.24);
+    }
+    .liquid-btn-clear {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.04) 100%);
+      backdrop-filter: blur(20px) saturate(180%) brightness(1.1);
+      -webkit-backdrop-filter: blur(20px) saturate(180%) brightness(1.1);
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      border-top-color: rgba(255, 255, 255, 0.58);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45), inset 0 1.5px 1px rgba(255, 255, 255, 0.50);
+    }
+  </style>
+</head>
+<body class="bg-obsidian-black text-ice-white font-body antialiased overflow-x-hidden">
+
+  <header id="main-nav" class="fixed top-5 left-1/2 -translate-x-1/2 w-[calc(100%-48px)] max-w-[1320px] z-40 rounded-full liquid-capsule">
+    <div class="px-8 h-16 flex items-center justify-between">
+      <a href="../fitone-homepage/FitOneHomepage.html" class="flex items-center gap-gutter-sm" aria-label="FITONE Home">
+        <svg width="136" height="32" viewBox="0 0 136 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M4 28L12 4H30L28 10H16L14.5 14.5H24L22 20H12.5L10 28H4Z" fill="#F5F5F2"></path>
+          <path d="M32 28L40 4H47L39 28H32Z" fill="#F5F5F2"></path>
+          <path d="M49 10L51 4H71L69 10H62L56 28H49L55 10H49Z" fill="#F5F5F2"></path>
+          <path d="M74 4H88L80 28H66L74 4Z" fill="#00E5A3"></path>
+          <path d="M79 9H82L76.5 23H73.5L79 9Z" fill="#060707"></path>
+          <path d="M89 28L97 4H104L107 17L111.5 4H118L110 28H103L100 15L95.5 28H89Z" fill="#F5F5F2"></path>
+          <path d="M119 28L127 4H136L134 10H131L129.5 13.5H134.5L132.5 19H127.5L126 22.5H133L131 28H119Z" fill="#F5F5F2"></path>
+        </svg>
+      </a>
+      <nav class="hidden lg:flex items-center gap-gutter-xl" aria-label="Primary Navigation">
+        <a href="../fitone-experience/FitOneExperience.html" class="font-label text-label-md uppercase text-ice-white hover:text-electric-volt transition-colors">Experience</a>
+        <a href="../fitone-training/FitOneTraining.html" class="font-label text-label-md uppercase text-ice-white hover:text-electric-volt transition-colors">Training</a>
+        <a href="../fitone-coaches/FitOneCoaches.html" class="font-label text-label-md uppercase text-ice-white hover:text-electric-volt transition-colors">Coaches</a>
+        <a href="../fitone-membership/FitOneMembership.html" class="font-label text-label-md uppercase text-ice-white hover:text-electric-volt transition-colors">Membership</a>
+        <a href="../fitone-results/FitOneResults.html" class="font-label text-label-md uppercase text-electric-volt">Results</a>
+        <a href="../fitone-contact/FitOneContact.html" class="font-label text-label-md uppercase text-ice-white hover:text-electric-volt transition-colors">Contact</a>
+      </nav>
+      <div class="flex items-center gap-gutter-md">
+        <a href="../fitone-contact/FitOneContact.html" class="inline-flex items-center gap-gutter-sm liquid-btn-volt rounded-full text-on-electric-volt px-gutter-lg py-gutter-sm font-label text-label-md uppercase hover:scale-105 transition-transform">
+          <span>JOIN NOW ↗</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-28">
+    <section class="relative bg-obsidian-black glass-ambient py-section overflow-hidden">
+      <div class="max-w-[1440px] mx-auto px-page-margin">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-gutter-xl gap-gutter-md">
+          <div>
+            <div class="inline-flex items-center gap-2 glass-panel-dark rounded-full px-4 py-1.5 mb-gutter-md">
+              <span class="w-2 h-2 rounded-full bg-electric-volt"></span>
+              <span class="font-label text-label-sm uppercase text-ice-white">05 / VERIFIED MEMBER JOURNEYS</span>
+            </div>
+            <h1 class="font-display text-display-xl uppercase text-ice-white leading-none">THE PROOF<br>IS IN THE <span class="text-electric-volt">PROGRESS.</span></h1>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <button id="res-prev" type="button" class="px-gutter-lg py-gutter-sm liquid-btn-clear rounded-full font-label text-label-md uppercase text-ice-white">← PREV STORY</button>
+            <button id="res-next" type="button" class="px-gutter-lg py-gutter-sm liquid-btn-clear rounded-full font-label text-label-md uppercase text-ice-white">NEXT STORY →</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-12 gap-gutter-xl items-center">
+          <div class="col-span-12 lg:col-span-6">
+            <div id="res-compare" class="relative w-full h-[540px] rounded-3xl overflow-hidden border border-ice-white/20 select-none">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDk4SW0wnJUDspfPRmEudfO-cipCTjO14CoHRF1agKYJEr2t0IJJbOhydmzAbzvroM6P5ea4D0jbWvIiA5YLqVKtRbuvqnLkoRYKeN45c81OEFy1e0Gv9wtaqkdkD9ZOik8cRY4LmtzLuUjmSausMT3stLytAexXVtFW2KEVyuoDcrSfjOJYEdwa19iWvQToQCI35pLauww9I9hg56XCe2-33Tw6Ytj-59gXPyPXL76f4_WUJbz0JZkow" alt="Day 120 transformation" class="absolute inset-0 w-full h-full object-cover">
+              <div id="res-before" class="absolute inset-0 overflow-hidden" style="width: 50%;">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAo-BaOBpCsug8GwvYgh8Reyk_F4P2xg2IcDgKRauf6Zh4IdL2pzUCN-7J4W4cl61wzPHdx1rWNoD0Dm5qWCR6BywdtCxwTmVms46IrrDNS6ft-fQqYeyklgsXDjB7ShMDD_ha5fchvH_7D5_YXGscjomDDFlkcVRV8c_s8lhEIJlnWXDk7_WR-omgys2MkkJlaeSl4Mc9U1gfqHZ1LRBQW_MDrmnHGYfc_S0ToXkHb2R6xpGJnoxupJao" alt="Day 01 starting point" class="w-full h-full object-cover max-w-none" style="width: 640px; height: 540px;">
+              </div>
+              <div id="res-divider" class="absolute top-0 bottom-0 w-1 bg-electric-volt cursor-ew-resize" style="left: 50%;">
+                <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-10 h-10 rounded-full liquid-btn-volt text-on-electric-volt flex items-center justify-center font-label text-label-sm font-bold">⇄</div>
+              </div>
+              <span class="absolute top-gutter-md left-gutter-md glass-panel-dark rounded-full px-gutter-md py-gutter-xs font-label text-label-sm text-ice-white">DAY 01</span>
+              <span class="absolute top-gutter-md right-gutter-md liquid-btn-volt rounded-full px-gutter-md py-gutter-xs font-label text-label-sm text-on-electric-volt font-bold">DAY 120</span>
+            </div>
+          </div>
+
+          <div class="col-span-12 lg:col-span-6 glass-panel rounded-3xl p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex items-center gap-gutter-md font-label text-label-md text-electric-volt tabular-nums">
+              <span>DAY 01</span>
+              <span class="flex-1 h-0.5 bg-outline relative"><span class="absolute left-0 top-0 bottom-0 w-3/4 bg-electric-volt"></span></span>
+              <span id="res-days">DAY 120</span>
+            </div>
+            <h2 id="res-name" class="font-display text-headline-lg uppercase text-ice-white">ARJUN VERMA · 120 DAYS</h2>
+            <p id="res-quote" class="font-body text-body-lg text-ice-white text-pretty">
+              &#34;Walking into FitOne at 5:30 AM felt intimidating for the first week. By week twelve, structured strength blocks and Vikram&#39;s coaching completely rewired my discipline.&#34;
+            </p>
+            <div class="grid grid-cols-2 gap-gutter-md border-y border-ice-white/15 py-gutter-lg">
+              <div>
+                <span class="font-label text-label-sm uppercase text-titanium-silver block">PROGRAM</span>
+                <span id="res-prog" class="font-title text-title-lg text-ice-white">Strength &amp; Recomp</span>
+              </div>
+              <div>
+                <span class="font-label text-label-sm uppercase text-titanium-silver block">COACH</span>
+                <span id="res-coach" class="font-title text-title-lg text-electric-volt">Vikram Rao</span>
+              </div>
+            </div>
+            <a href="../fitone-contact/FitOneContact.html" class="inline-flex items-center justify-center gap-gutter-sm liquid-btn-volt rounded-full text-on-electric-volt px-gutter-xl py-gutter-md font-label text-label-md uppercase hover:scale-105 transition-transform w-fit">
+              <span>START YOUR 120-DAY BLOCK ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community Culture Wall -->
+    <section class="bg-carbon-black py-section border-t border-outline">
+      <div class="max-w-[1440px] mx-auto px-page-margin">
+        <div class="mb-gutter-xl">
+          <span class="font-label text-label-md uppercase text-electric-volt block mb-gutter-sm">@FITONE.PERFORMANCE</span>
+          <h2 class="font-display text-display-lg uppercase text-ice-white leading-none">500+ VERIFIED TRANSFORMATIONS.</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+          <div class="relative rounded-3xl overflow-hidden border border-ice-white/15 min-h-[20rem] h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD-g7FuQOdd65f3HeqGHueQPmSsuFYWXmznQpUs3Mr9y4htXc3hD1ckRuHDCNNYek0Ca7t-6FbXNzmndwGPre4CjcEZFoO1Tug1aP33W9REHbgDM8y8vwvoC9q1_5AhXSqCHUN8Q-GTWDWyQqH5rX7cNZ1lgeCHrzP_r4Wc6KdelQO_0CfWaRwyxzC3at8ZGdgM8bvwNq2uHk8xEw_EdK7hyXjmhxX5flsUVYfIA7oa7jhgmsZY2rsbYw8" alt="Saturday barbell club" class="w-full h-full object-cover">
+            <div class="absolute bottom-4 left-4 glass-panel-dark rounded-full px-4 py-1.5 font-label text-label-sm uppercase text-electric-volt">SATURDAY BARBELL CLUB</div>
+          </div>
+          <div class="relative rounded-3xl overflow-hidden border border-ice-white/15 min-h-[20rem] h-full">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBzEqIvO9nTmdnIXM3cq1x3RoQRxXixT6PaNLOQ9w3gLPgbEdvVueX4ZAzGeO7NL0HQQZNYkAcPrs-hiDjn9Kpe_ELmGimpB72QCRU2NSwAomlgn2zAcMEcFSz2QM9ARUXkKWEsdQoKvgfDrAY_IZESy4KEj25RWytzCcybhO_B0DPR2II4fWzSe4PVS36nd19Lyi0ewxzayLy-rU277g_roOr3VBFhie5wJvyGY39A71MfzRcvXDJhPaqeI8Dj" alt="Hyrox prep engine" class="w-full h-full object-cover">
+            <div class="absolute bottom-4 left-4 glass-panel-dark rounded-full px-4 py-1.5 font-label text-label-sm uppercase text-ice-white">HYROX PREP ENGINE</div>
+          </div>
+          <div class="bg-electric-volt text-on-electric-volt rounded-3xl p-8 flex flex-col justify-between gap-4 min-h-[20rem] h-full">
+            <span class="font-label text-label-sm uppercase font-bold">COMMUNITY CHALLENGE</span>
+            <div class="font-display text-display-lg uppercase leading-none">100K METER ROW · THIS SUNDAY</div>
+            <span class="font-label text-label-sm uppercase">06:30 AM · INDIRANAGAR</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-obsidian-black border-t border-outline pt-gutter-xl pb-gutter-lg">
+    <div class="max-w-[1440px] mx-auto px-page-margin">
+      <div class="grid grid-cols-12 gap-gutter-lg pb-gutter-xl border-b border-outline font-label text-label-sm uppercase text-titanium-silver">
+        <div class="col-span-12 md:col-span-4 flex flex-col gap-gutter-sm">
+          <span class="text-ice-white">FITONE PERFORMANCE CENTRE</span>
+          <span>100 FEET ROAD, INDIRANAGAR, BENGALURU</span>
+        </div>
+        <div class="col-span-6 md:col-span-4 flex flex-col gap-gutter-sm">
+          <a href="../fitone-experience/FitOneExperience.html" class="hover:text-electric-volt">THE EXPERIENCE</a>
+          <a href="../fitone-training/FitOneTraining.html" class="hover:text-electric-volt">TRAINING PROGRAMS</a>
+          <a href="../fitone-membership/FitOneMembership.html" class="hover:text-electric-volt">MEMBERSHIP PASSES</a>
+        </div>
+        <div class="col-span-6 md:col-span-4 flex flex-col gap-gutter-sm md:items-end">
+          <a href="../fitone-homepage/FitOneHomepage.html" class="text-electric-volt hover:text-ice-white">BACK TO HOME ↑</a>
+          <span>PRIVACY POLICY · TERMS · FREEZE POLICY</span>
+        </div>
+      </div>
+      <div class="pt-gutter-xl overflow-hidden select-none text-center">
+        <div class="font-display text-[220px] leading-none tracking-tight text-ice-white uppercase">FIT<span class="text-electric-volt">O</span>NE</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const box = document.getElementById('res-compare');
+      const clip = document.getElementById('res-before');
+      const div = document.getElementById('res-divider');
+      let dragging = false;
+      function move(x) {
+        const r = box.getBoundingClientRect();
+        const pct = Math.max(10, Math.min(90, ((x - r.left) / r.width) * 100));
+        clip.style.width = `${pct}%`;
+        div.style.left = `${pct}%`;
+      }
+      box.addEventListener('mousedown', (e) => { dragging = true; move(e.clientX); });
+      window.addEventListener('mousemove', (e) => { if (dragging) move(e.clientX); });
+      window.addEventListener('mouseup', () => { dragging = false; });
+
+      const stories = [
+        { name: 'ARJUN VERMA · 120 DAYS', days: 'DAY 120', prog: 'Strength & Recomp', coach: 'Vikram Rao', quote: '"Walking into FitOne at 5:30 AM felt intimidating for the first week. By week twelve, structured strength blocks and Vikram\'s coaching completely rewired my discipline."' },
+        { name: 'MEERA SHETTY · 90 DAYS', days: 'DAY 090', prog: 'Fat Loss & Conditioning', coach: 'Ananya Nair', quote: '"Zero crash diets. Just four coached sessions a week, daily step targets, and measurable energy I hadn\'t felt in years."' }
+      ];
+      let idx = 0;
+      function render() {
+        const s = stories[idx];
+        document.getElementById('res-name').textContent = s.name;
+        document.getElementById('res-days').textContent = s.days;
+        document.getElementById('res-prog').textContent = s.prog;
+        document.getElementById('res-coach').textContent = s.coach;
+        document.getElementById('res-quote').textContent = s.quote;
+      }
+      document.getElementById('res-next').addEventListener('click', () => { idx = (idx + 1) % stories.length; render(); });
+      document.getElementById('res-prev').addEventListener('click', () => { idx = (idx - 1 + stories.length) % stories.length; render(); });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,341 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FITONE — Contact</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian-black': '#060707',
+        'on-obsidian-black': '#F5F5F2',
+        'carbon-black': '#0C0E0F',
+        'on-carbon-black': '#F5F5F2',
+        'graphite-grey': '#171A1C',
+        'on-graphite-grey': '#F5F5F2',
+        'industrial-grey': '#292D30',
+        'on-industrial-grey': '#F5F5F2',
+        'titanium-silver': '#A4A8AB',
+        'on-titanium-silver': '#060707',
+        'ice-white': '#F5F5F2',
+        'on-ice-white': '#060707',
+        'electric-volt': '#00E5A3',
+        'on-electric-volt': '#060707',
+        'primary': '#00E5A3',
+        'on-primary': '#060707',
+        'secondary': '#F5F5F2',
+        'on-secondary': '#060707',
+        'surface': '#060707',
+        'on-surface': '#F5F5F2',
+        'on-surface-variant': '#A4A8AB',
+        'surface-container-low': '#0C0E0F',
+        'surface-container': '#171A1C',
+        'surface-container-high': '#292D30',
+        'outline': '#292D30',
+        'outline-variant': '#A4A8AB',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '96px',
+        'page-margin': '64px',
+      },
+      fontFamily: {
+        'display': ['"Anton"', 'sans-serif'],
+        'headline': ['"Anton"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Space Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-hero': ['160px', { lineHeight: '144px', letterSpacing: '-3px', fontWeight: '400' }],
+        'display-hero-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-xl': ['112px', { lineHeight: '104px', letterSpacing: '-2px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg': ['80px', { lineHeight: '78px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '30px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['56px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['36px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md-mobile': ['22px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['24px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '400' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '320ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .arch-grid {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+    .glass-panel {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.13) 0%, rgba(255, 255, 255, 0.04) 48%, rgba(255, 255, 255, 0.08) 100%);
+      backdrop-filter: blur(22px) saturate(190%) brightness(1.08);
+      -webkit-backdrop-filter: blur(22px) saturate(190%) brightness(1.08);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      border-top-color: rgba(255, 255, 255, 0.45);
+      box-shadow: 0 28px 64px -12px rgba(0, 0, 0, 0.65), inset 0 1.5px 1px rgba(255, 255, 255, 0.45);
+    }
+    .glass-panel-dark {
+      background: linear-gradient(135deg, rgba(16, 19, 21, 0.72) 0%, rgba(6, 7, 7, 0.58) 55%, rgba(23, 26, 28, 0.68) 100%);
+      backdrop-filter: blur(26px) saturate(175%) brightness(1.04);
+      -webkit-backdrop-filter: blur(26px) saturate(175%) brightness(1.04);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-top-color: rgba(255, 255, 255, 0.40);
+      box-shadow: 0 28px 64px -12px rgba(0, 0, 0, 0.72), inset 0 1.5px 1px rgba(255, 255, 255, 0.36);
+    }
+    .glass-panel-volt {
+      background: linear-gradient(135deg, rgba(0, 229, 163, 0.18) 0%, rgba(16, 19, 21, 0.66) 52%, rgba(0, 229, 163, 0.10) 100%);
+      backdrop-filter: blur(26px) saturate(195%) brightness(1.06);
+      -webkit-backdrop-filter: blur(26px) saturate(195%) brightness(1.06);
+      border: 1px solid rgba(0, 229, 163, 0.55);
+      border-top-color: rgba(142, 255, 214, 0.75);
+      box-shadow: 0 28px 64px -12px rgba(0, 0, 0, 0.68), inset 0 1.5px 1px rgba(142, 255, 214, 0.55);
+    }
+    .liquid-capsule {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(12, 14, 15, 0.62) 100%);
+      backdrop-filter: blur(28px) saturate(190%) brightness(1.08);
+      -webkit-backdrop-filter: blur(28px) saturate(190%) brightness(1.08);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-top-color: rgba(255, 255, 255, 0.48);
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.65), inset 0 1.5px 1px rgba(255, 255, 255, 0.45), inset 0 -1px 3px rgba(0, 229, 163, 0.16);
+    }
+    .liquid-btn-volt {
+      background: linear-gradient(135deg, rgba(67, 255, 187, 0.96) 0%, rgba(0, 229, 163, 0.88) 55%, rgba(0, 179, 126, 0.94) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      box-shadow: 0 14px 36px rgba(0, 229, 163, 0.28), inset 0 2px 1px rgba(255, 255, 255, 0.70), inset 0 -2px 5px rgba(0, 0, 0, 0.24);
+    }
+    .liquid-btn-clear {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0.04) 100%);
+      backdrop-filter: blur(20px) saturate(180%) brightness(1.1);
+      -webkit-backdrop-filter: blur(20px) saturate(180%) brightness(1.1);
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      border-top-color: rgba(255, 255, 255, 0.58);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45), inset 0 1.5px 1px rgba(255, 255, 255, 0.50);
+    }
+  </style>
+</head>
+<body class="bg-obsidian-black text-ice-white font-body antialiased overflow-x-hidden">
+
+  <header id="main-nav" class="fixed top-5 left-1/2 -translate-x-1/2 w-[calc(100%-48px)] max-w-[1320px] z-40 rounded-full liquid-capsule">
+    <div class="px-8 h-16 flex items-center justify-between">
+      <a href="../fitone-homepage/FitOneHomepage.html" class="flex items-center gap-gutter-sm" aria-label="FITONE Home">
+        <svg width="136" height="32" viewBox="0 0 136 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M4 28L12 4H30L28 10H16L14.5 14.5H24L22 20H12.5L10 28H4Z" fill="#F5F5F2"></path>
+          <path d="M32 28L40 4H47L39 28H32Z" fill="#F5F5F2"></path>
+          <path d="M49 10L51 4H71L69 10H62L56 28H49L55 10H49Z" fill="#F5F5F2"></path>
+          <path d="M74 4H88L80 28H66L74 4Z" fill="#00E5A3"></path>
+          <path d="M79 9H82L76.5 23H73.5L79 9Z" fill="#060707"></path>
+          <path d="M89 28L97 4H104L107 17L111.5 4H118L110 28H103L100 15L95.5 28H89Z" fill="#F5F5F2"></path>
+          <path d="M119 28L127 4H136L134 10H131L129.5 13.5H134.5L132.5 19H127.5L126 22.5H133L131 28H119Z" fill="#F5F5F2"></path>
+        </svg>
+      </a>
+      <nav class="hidden lg:flex items-center gap-gutter-xl" aria-label="Primary Navigation">
+        <a href="../fitone-experience/FitOneExperience.html" class="font-label text-label-md uppercase text-ice-white hover:text-electric-volt transition-colors">Experience</a>
+        <a href="../fitone-training/FitOneTraining.html" class="font-label text-label-md uppercase text-ice-white hover:text-electric-volt transition-colors">Training</a>
+        <a href="../fitone-coaches/FitOneCoaches.html" class="font-label text-label-md uppercase text-ice-white hover:text-electric-volt transition-colors">Coaches</a>
+        <a href="../fitone-membership/FitOneMembership.html" class="font-label text-label-md uppercase text-ice-white hover:text-electric-volt transition-colors">Membership</a>
+        <a href="../fitone-results/FitOneResults.html" class="font-label text-label-md uppercase text-ice-white hover:text-electric-volt transition-colors">Results</a>
+        <a href="../fitone-contact/FitOneContact.html" class="font-label text-label-md uppercase text-electric-volt">Contact</a>
+      </nav>
+      <div class="flex items-center gap-gutter-md">
+        <a href="#c-builder" class="inline-flex items-center gap-gutter-sm liquid-btn-volt rounded-full text-on-electric-volt px-gutter-lg py-gutter-sm font-label text-label-md uppercase hover:scale-105 transition-transform">
+          <span>JOIN NOW ↗</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-28">
+    <!-- Direct WhatsApp Concierge -->
+    <section id="c-builder" class="relative bg-electric-volt text-on-electric-volt py-section overflow-hidden">
+      <div class="max-w-[1440px] mx-auto px-page-margin grid grid-cols-12 gap-gutter-xl items-start">
+        <div class="col-span-12 lg:col-span-5 flex flex-col gap-gutter-lg">
+          <span class="font-label text-label-md uppercase font-bold">06 / DIRECT CONCIERGE</span>
+          <h1 class="font-display text-display-xl uppercase leading-none">YOUR NEXT<br>VERSION<br>STARTS HERE.</h1>
+          <p class="font-body text-body-lg text-on-electric-volt/85">
+            Configure your trial or membership enquiry in three quick steps. Review your personalised message and send directly via WhatsApp.
+          </p>
+        </div>
+
+        <div class="col-span-12 lg:col-span-7 glass-panel-dark rounded-3xl text-ice-white p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <div>
+              <label for="c-goal" class="font-label text-label-sm uppercase text-ice-white block mb-gutter-xs">STEP 01 — YOUR GOAL</label>
+              <select id="c-goal" class="w-full bg-carbon-black/75 border border-ice-white/15 rounded-xl text-ice-white font-body text-body-sm p-gutter-sm focus:border-electric-volt">
+                <option value="Strength &amp; Muscle Gain">Strength &amp; Muscle Gain</option>
+                <option value="Fat Loss &amp; Conditioning">Fat Loss &amp; Conditioning</option>
+                <option value="Body Transformation">Body Transformation</option>
+                <option value="Athletic Performance">Athletic Performance</option>
+              </select>
+            </div>
+            <div>
+              <label for="c-plan" class="font-label text-label-sm uppercase text-ice-white block mb-gutter-xs">STEP 02 — MEMBERSHIP PLAN</label>
+              <select id="c-plan" class="w-full bg-carbon-black/75 border border-ice-white/15 rounded-xl text-ice-white font-body text-body-sm p-gutter-sm focus:border-electric-volt">
+                <option value="FITONE PRO (6 Months)">FITONE PRO (6 Months)</option>
+                <option value="FITONE CORE (3 Months)">FITONE CORE (3 Months)</option>
+                <option value="FITONE ELITE (12 Months)">FITONE ELITE (12 Months)</option>
+              </select>
+            </div>
+            <div>
+              <label for="c-name" class="font-label text-label-sm uppercase text-ice-white block mb-gutter-xs">STEP 03 — YOUR NAME</label>
+              <input id="c-name" type="text" placeholder="e.g. Rohan Mehta" class="w-full bg-carbon-black/75 border border-ice-white/15 rounded-xl text-ice-white font-body text-body-sm p-gutter-sm focus:border-electric-volt">
+            </div>
+            <div>
+              <label for="c-time" class="font-label text-label-sm uppercase text-ice-white block mb-gutter-xs">PREFERRED TRAINING TIME</label>
+              <select id="c-time" class="w-full bg-carbon-black/75 border border-ice-white/15 rounded-xl text-ice-white font-body text-body-sm p-gutter-sm focus:border-electric-volt">
+                <option value="06:00 AM – 09:00 AM">06:00 AM – 09:00 AM</option>
+                <option value="05:00 PM – 09:00 PM">05:00 PM – 09:00 PM</option>
+                <option value="Weekend Visit">Weekend Visit</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="glass-panel rounded-2xl p-gutter-md">
+            <span class="font-label text-label-sm uppercase text-ice-white block mb-gutter-xs">LIVE WHATSAPP MESSAGE PREVIEW</span>
+            <p id="c-preview" class="font-label text-label-sm text-ice-white whitespace-pre-line leading-relaxed"></p>
+          </div>
+
+          <a id="c-submit" href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm liquid-btn-volt rounded-full text-on-electric-volt px-gutter-xl py-gutter-md font-label text-label-lg uppercase hover:scale-105 transition-transform">
+            <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+            <span>CONTINUE TO WHATSAPP ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Visit -->
+    <section class="relative bg-obsidian-black border-t border-outline">
+      <div class="max-w-[1440px] mx-auto grid grid-cols-12">
+        <div class="col-span-12 lg:col-span-6 bg-carbon-black border-r border-outline min-h-[440px] relative arch-grid flex items-center justify-center p-gutter-xl">
+          <div class="relative flex flex-col items-center gap-gutter-md">
+            <div class="w-16 h-16 rounded-2xl liquid-btn-volt text-on-electric-volt flex items-center justify-center font-display text-headline-md">F1</div>
+            <div class="glass-panel-volt rounded-2xl px-gutter-lg py-gutter-md text-center">
+              <span class="font-label text-label-sm uppercase text-electric-volt block">FITONE FLAGSHIP CENTRE</span>
+              <span class="font-body text-body-sm text-ice-white">100 Feet Road, Indiranagar · Bengaluru</span>
+            </div>
+          </div>
+          <span class="absolute bottom-gutter-md left-gutter-md font-label text-label-sm uppercase text-titanium-silver">VALET &amp; BASEMENT PARKING AVAILABLE</span>
+        </div>
+
+        <div class="col-span-12 lg:col-span-6 p-page-margin flex flex-col justify-between gap-gutter-xl">
+          <div>
+            <span class="font-label text-label-md uppercase text-electric-volt block mb-gutter-sm">VISIT THE GYM</span>
+            <h2 class="font-display text-display-lg uppercase text-ice-white leading-none">YOUR TRAINING<br>GROUND AWAITS.</h2>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-lg border-y border-outline py-gutter-lg">
+            <div>
+              <span class="font-label text-label-sm uppercase text-titanium-silver block">MON – SAT</span>
+              <span class="font-title text-title-lg text-ice-white tabular-nums">05:00 – 23:00</span>
+            </div>
+            <div>
+              <span class="font-label text-label-sm uppercase text-titanium-silver block">SUNDAY</span>
+              <span class="font-title text-title-lg text-ice-white tabular-nums">06:30 – 20:00</span>
+            </div>
+            <div>
+              <span class="font-label text-label-sm uppercase text-titanium-silver block">DIRECT LINE</span>
+              <span class="font-title text-title-lg text-electric-volt tabular-nums">+91 98765 43210</span>
+            </div>
+            <div class="min-w-0">
+              <span class="font-label text-label-sm uppercase text-titanium-silver block">EMAIL</span>
+              <span class="font-body text-body-md text-ice-white break-all">concierge@fitone.club</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-gutter-md">
+            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm liquid-btn-clear rounded-full text-ice-white px-gutter-lg py-gutter-md font-label text-label-md uppercase hover:border-electric-volt hover:text-electric-volt transition-colors">
+              <span>GET DIRECTIONS →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-obsidian-black border-t border-outline pt-gutter-xl pb-gutter-lg">
+    <div class="max-w-[1440px] mx-auto px-page-margin">
+      <div class="grid grid-cols-12 gap-gutter-lg pb-gutter-xl border-b border-outline font-label text-label-sm uppercase text-titanium-silver">
+        <div class="col-span-12 md:col-span-4 flex flex-col gap-gutter-sm">
+          <span class="text-ice-white">FITONE PERFORMANCE CENTRE</span>
+          <span>100 FEET ROAD, INDIRANAGAR, BENGALURU</span>
+        </div>
+        <div class="col-span-6 md:col-span-4 flex flex-col gap-gutter-sm">
+          <a href="../fitone-experience/FitOneExperience.html" class="hover:text-electric-volt">THE EXPERIENCE</a>
+          <a href="../fitone-training/FitOneTraining.html" class="hover:text-electric-volt">TRAINING PROGRAMS</a>
+          <a href="../fitone-membership/FitOneMembership.html" class="hover:text-electric-volt">MEMBERSHIP PASSES</a>
+        </div>
+        <div class="col-span-6 md:col-span-4 flex flex-col gap-gutter-sm md:items-end">
+          <a href="../fitone-homepage/FitOneHomepage.html" class="text-electric-volt hover:text-ice-white">BACK TO HOME ↑</a>
+          <span>PRIVACY POLICY · TERMS · FREEZE POLICY</span>
+        </div>
+      </div>
+      <div class="pt-gutter-xl overflow-hidden select-none text-center">
+        <div class="font-display text-[220px] leading-none tracking-tight text-ice-white uppercase">FIT<span class="text-electric-volt">O</span>NE</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      function updateWA() {
+        const goal = document.getElementById('c-goal').value;
+        const plan = document.getElementById('c-plan').value;
+        const name = document.getElementById('c-name').value || 'Visitor';
+        const time = document.getElementById('c-time').value;
+        const msg = `Hello FitOne Team!\nI would like to know more about joining FitOne.\nName: ${name}\nFitness Goal: ${goal}\nMembership: ${plan}\nPreferred Time: ${time}\nPlease share the membership details and trial availability.`;
+        document.getElementById('c-preview').textContent = msg;
+        document.getElementById('c-submit').href = `https://wa.me/919876543210?text=${encodeURIComponent(msg)}`;
+      }
+      ['c-goal', 'c-plan', 'c-name', 'c-time'].forEach((id) => {
+        document.getElementById(id).addEventListener('input', updateWA);
+      });
+      updateWA();
+    })();
+  </script>
+
+
+</body></html>
