@@ -8,6 +8,7 @@ import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, ChevronLeft, ChevronRig
 import { navigation, site } from "@/config/site";
 import { goals, plans, programs, zones } from "@/data/content";
 import { calculateLab, type LabMode } from "@/lib/calculations";
+import { withBasePath } from "@/lib/paths";
 import { whatsappUrl } from "@/lib/whatsapp";
 
 function Logo({ light = false }: { light?: boolean }) {
@@ -224,7 +225,7 @@ export function Footer() {
 
 function MediaPlaceholder({ className = "", label = "FITZONE FITNESS PHOTOGRAPH REQUIRED BEFORE LAUNCH", src, alt, badge }: { className?: string; label?: string; src?: string; alt?: string; badge?: string }) {
   return <div className={`media-placeholder${src ? " has-image" : ""} ${className}`} role="img" aria-label={src ? `${alt ?? label}. Temporary visual concept; replace with approved FitZone Fitness photography before launch.` : label}>
-    {src && <Image className="media-image" src={src} alt="" fill sizes="(max-width: 760px) 100vw, 60vw" />}
+    {src && <Image className="media-image" src={withBasePath(src)} alt="" fill sizes="(max-width: 760px) 100vw, 60vw" />}
     <div className="media-grid" /><span className="media-watermark">F<span>1</span></span>
     <span className="media-caption">{src ? badge ?? "VISUAL CONCEPT · REPLACE BEFORE LAUNCH" : label}</span>
   </div>;
@@ -347,7 +348,7 @@ export function HomeExperience() {
 
     <section className="final-call"><MediaPlaceholder label="FITZONE FITNESS CLOSING CAMPAIGN PHOTOGRAPH REQUIRED" src="/images/stitch/fitone-hero-campaign.webp" alt="FITZONE FITNESS campaign image concept" badge="CAMPAIGN CONCEPT · REPLACE BEFORE LAUNCH" /><div className="final-copy"><Eyebrow>THE FINAL DECISION</Eyebrow><h2>ONE DAY.<br /><em>OR DAY ONE.</em></h2><p>THE CHOICE IS YOURS.</p><a className="button button-mint" href="#enquiry">Make today day one <ArrowUpRight size={17} /></a></div></section>
     <a className="floating-whatsapp" href={messageUrl ?? "#enquiry"} target={messageUrl ? "_blank" : undefined} rel={messageUrl ? "noopener noreferrer" : undefined} aria-label={messageUrl ? "Ask FitZone Fitness on WhatsApp" : "Open the FitZone Fitness enquiry form"}><span className="whatsapp-icon"><MessageCircle size={19} /></span><span><small>READY WHEN YOU ARE</small> ASK FITZONE FITNESS</span><ArrowUpRight size={15} /></a>
-    {activeGalleryImage && <div className="lightbox" role="dialog" aria-modal="true" aria-label="FITZONE FITNESS visual concept preview" onClick={() => setActiveGalleryImage(null)} onTouchStart={(event) => { touchStartX.current = event.changedTouches[0]?.clientX ?? null; }} onTouchEnd={(event) => { const endX = event.changedTouches[0]?.clientX; if (touchStartX.current !== null && endX !== undefined && Math.abs(endX - touchStartX.current) > 45) navigateGallery(endX < touchStartX.current ? 1 : -1); touchStartX.current = null; }}><button ref={lightboxClose} type="button" className="lightbox-close" aria-label="Close gallery preview" onClick={() => setActiveGalleryImage(null)}><X size={18} /> CLOSE</button><button type="button" className="lightbox-nav lightbox-prev" aria-label="Previous photo" onClick={(event) => { event.stopPropagation(); navigateGallery(-1); }}><ChevronLeft /></button><Image onClick={(event) => event.stopPropagation()} src={activeGalleryImage} alt="Temporary visual concept from the FITZONE FITNESS design reference" width={1600} height={1000} /><button type="button" className="lightbox-nav lightbox-next" aria-label="Next photo" onClick={(event) => { event.stopPropagation(); navigateGallery(1); }}><ChevronRight /></button><p>VISUAL CONCEPT · REPLACE WITH APPROVED FITZONE FITNESS PHOTOGRAPHY BEFORE LAUNCH</p></div>}
+    {activeGalleryImage && <div className="lightbox" role="dialog" aria-modal="true" aria-label="FITZONE FITNESS visual concept preview" onClick={() => setActiveGalleryImage(null)} onTouchStart={(event) => { touchStartX.current = event.changedTouches[0]?.clientX ?? null; }} onTouchEnd={(event) => { const endX = event.changedTouches[0]?.clientX; if (touchStartX.current !== null && endX !== undefined && Math.abs(endX - touchStartX.current) > 45) navigateGallery(endX < touchStartX.current ? 1 : -1); touchStartX.current = null; }}><button ref={lightboxClose} type="button" className="lightbox-close" aria-label="Close gallery preview" onClick={() => setActiveGalleryImage(null)}><X size={18} /> CLOSE</button><button type="button" className="lightbox-nav lightbox-prev" aria-label="Previous photo" onClick={(event) => { event.stopPropagation(); navigateGallery(-1); }}><ChevronLeft /></button><Image onClick={(event) => event.stopPropagation()} src={withBasePath(activeGalleryImage)} alt="Temporary visual concept from the FITZONE FITNESS design reference" width={1600} height={1000} /><button type="button" className="lightbox-nav lightbox-next" aria-label="Next photo" onClick={(event) => { event.stopPropagation(); navigateGallery(1); }}><ChevronRight /></button><p>VISUAL CONCEPT · REPLACE WITH APPROVED FITZONE FITNESS PHOTOGRAPHY BEFORE LAUNCH</p></div>}
   </>;
 }
 

@@ -25,8 +25,14 @@ Upload the contents of `out/`, not the source folder. Every route is exported wi
 
 - Import the repository.
 - The included `vercel.json` runs `npm run build` and serves the generated `out/` directory.
-- Vercel can serve the static export directly; no server features are required.
-- A Vercel-provided `*.vercel.app` URL works without a custom domain. Add a verified custom domain in the Vercel project settings when available.
+- The site exports static assets and does not require server features.
+
+## GitHub Pages
+
+- In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**.
+- The `.github/workflows/deploy-pages.yml` workflow builds and publishes the static export on pushes to `main`.
+- The workflow configures the repository path prefix for Pages and uploads `out/` as the site artifact.
+- The default project URL is `https://sachin854.github.io/fitone-site/`.
 
 ## GoDaddy cPanel
 
@@ -46,6 +52,6 @@ Options -Indexes
 
 Copy the contents of `out/` to the document root. Configure directory indexes to `index.html`, enable HTTPS, and serve the existing nested folders directly. Static export routes are emitted as `/route/index.html`.
 
-## GitHub-based deployment
+## GitHub checks
 
-The included `.github/workflows/ci.yml` runs install, lint, typecheck, Vitest and a production export on pushes and pull requests. Add a hosting workflow only after choosing the destination and setting the required secrets. No automatic deploy is configured.
+The `.github/workflows/ci.yml` workflow runs lint, typecheck, Vitest and a production export on pushes and pull requests. GitHub Pages deployment is handled by the separate `deploy-pages.yml` workflow.
