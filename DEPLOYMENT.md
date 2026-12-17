@@ -24,8 +24,9 @@ Upload the contents of `out/`, not the source folder. Every route is exported wi
 ## Vercel
 
 - Import the repository.
-- Build command: `npm run build`.
-- The generated `out/` directory contains the static export. Vercel can serve it as static assets; keep server features disabled.
+- The included `vercel.json` runs `npm run build` and serves the generated `out/` directory.
+- Vercel can serve the static export directly; no server features are required.
+- A Vercel-provided `*.vercel.app` URL works without a custom domain. Add a verified custom domain in the Vercel project settings when available.
 
 ## GoDaddy cPanel
 
